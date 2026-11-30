@@ -1,0 +1,63 @@
+local _, ns = ...
+local zones = ns.Zones("ptBR")
+
+zones[3] = { places = {
+    [3] = "Um deserto de pedra vermelha, quente e cheio de predadores. Os anões escavam ruínas dos titãs aqui, e os Ferro Negro do clã Umbraforja matam quem chega perto.", -- Badlands
+    [340] = "O posto da Horda nos Ermos, de onde partem os batedores.", -- Kargath
+    [338] = "A fortaleza dos Ferro Negro nos Ermos. O Ragnaros mandou um embaixador pra cá vigiar as escavações em Uldaman.", -- Angor Fortress
+    [339] = "Uma ravina onde dois dracos negros, o Neraçoite e o Hematus, estão presos. Dragões negros se mudaram pra perto deles.", -- Lethlor Ravine
+    [346] = "A escavação do Prospector Pé-de-malho, atacada pelos Ferro Negro. Quase todos morreram.", -- Hammertoe's Digsite
+    [345] = "Onde o Prospector Agmundo, que cuidava das escavações nos Ermos, parou de dar notícias.", -- Agmond's End
+    [341] = "Acampamento de ogros que saqueiam o equipamento que os anões largaram ao fugir de Uldaman.", -- Camp Kosh
+    [347] = "Uma gruta de ogros nos Ermos.", -- Dustbelch Grotto
+} }
+
+local q = {}
+zones[3].quests = q
+
+q[719] = "Os Ferro Negro do clã Umbraforja atacaram a escavação e mataram quase todo mundo. O anão perdeu tudo, inclusive as ferramentas." -- A Dwarf and His Tools
+q[720] = "Riscado a giz no mapa: 'Ryedol, estão me levando pra Uldaman. Mande ajuda. Pé-de-malho.'" -- A Sign of Hope
+q[762] = "O Ragnaros mandou o Embaixador Infernus à Fortaleza Angor pra vigiar o clã Umbraforja, que procura artefatos em Uldaman." -- An Ambassador of Evil
+q[2258] = "Um alquimista de renome precisa repor ingredientes que só existem nos Ermos." -- Badlands Reagent Run
+q[2203] = "O pedido é perigoso: frascos que drenam o sangue de um dragão guardião flâmeo. Em troca vem a receita da poção." -- Badlands Reagent Run II
+q[703] = "As asas de urubu no churrasco são famosas: molho encorpado, carne picante, e o cheiro atrai gente de longe." -- Barbecued Buzzard Wings
+q[782] = "Na Segunda Guerra a Horda se aliou ao Asa da Morte, e dois tenentes dele ficaram presos na Ravina Lethlor. É preciso saber se continuam lá." -- Broken Alliances
+q[793] = "O Selo da Terra é preso por três pedras rúnicas, nos pilares de Diamante, Opala e Ametista da Ravina Lethlor." -- Broken Alliances
+q[713] = "Nada impede um motor de esquentar como o Óleo Gélido. Esfria e lubrifica como nenhum outro." -- Coolant Heads Prevail
+q[1419] = "Já sentiu o calor dos Ermos? Os coiotes daqui são duros e ousados o bastante pra roubar." -- Coyote Thieves
+q[3821] = "Uma enviada foi investigar rituais estranhos dos ogros Pirobucho, nas Estepes Ardentes, e sumiu há três semanas." -- Dreadmaul Rock
+q[706] = "O aprendiz aprendeu com o mestre a encantar armas com fogo. O mestre foi visto por último numa ferraria de caçadores em Lordaeron." -- Fiery Blaze Enchantments
+q[738] = "O Prospector Agmundo cuidava das escavações nos Ermos e não dá notícia há semanas." -- Find Agmond
+q[737] = "Cuidado com este livro, e longe de mãos inimigas. Ele guarda muitas verdades, e a verdade pode queimar." -- Forbidden Knowledge
+q[714] = "O inventor mal te olha, distraído com o trabalho. Se um dia passar por Kharanos, tem emprego pra você." -- Gyro... What?
+q[715] = "As peças do Lotwil talvez sejam a menor das preocupações. Melhor ter uma poção de cura e uma de invisibilidade prontas, por via das dúvidas." -- Liquid Stone
+q[97821] = "Do núcleo do elemental caiu uma relíquia que, inclinada na mão, some refletindo o deserto em volta." -- Mirage Mirror
+q[718] = "Na pressa de sair de Uldaman, os anões largaram carroças e caixotes, e os ogros do Acampamento Kosh caíram em cima." -- Mirages
+q[739] = "O rastro de sangue mostra que o Agmundo se arrastou um bom pedaço antes de morrer. Na pedra, uma palavra: 'Murdaloc'." -- Murdaloc
+q[725] = "O que você viu precisa chegar ao Conselheiro Belgrum, junto com o bilhete." -- Passing Word of a Threat
+q[726] = "O Belgrum arregala os olhos ao ler. Más notícias, e o historiador pode agir em nome do rei." -- Passing Word of a Threat
+q[705] = "Um goblin baixinho sobrevive nos Ermos sendo esperto: sabe fazer bombas de clarão, e pra isso precisa de pérolas." -- Pearl Diving
+q[723] = "Ferido, o Pé-de-malho pede que o amuleto chegue ao Ryedol. Ele vai saber o que fazer." -- Prospect of Faith
+q[724] = "Quem sabe o que fazer é o Historiador Karnik, em Altaforja, que procurava os artefatos de Uldaman junto com o Pé-de-malho." -- Prospect of Faith
+q[1420] = "Um relatório novo pro Helgrum, no Pedregal. Não se perca nem caia pro inimigo." -- Report to Helgrum
+q[97617] = "A Liga dos Exploradores não tem tido sorte nos Ermos, mas o anão sabe que há artefatos por aqui." -- Safety Checks
+q[733] = "Sem material pra erguer defesas não dá pra ficar aqui. Os ogros da região andam bem equipados." -- Scrounging
+q[716] = "O inventor é pão-duro, então o ajudante te faz algo pelo trabalho, que pode até proteger da próxima invenção dele." -- Stone Is Better than Cloth
+q[710] = "Os grilhões de laço elemental vão deixar os magos invocarem elementais ainda mais fortes." -- Study of the Elements: Rock
+q[711] = "As próximas peças pedem mais força: lajes grandes dos elementais da rocha." -- Study of the Elements: Rock
+q[712] = "Falta uma peça: as braçadeiras de liga de pedra dos elementais maiores da rocha." -- Study of the Elements: Rock
+q[97663] = "Umas pedras da Terrasseca tinham entalhes. O estudioso fez cópias pra estudar, e os ogros perceberam." -- Supplies and Studies
+q[78823] = "O desenho, feito com traços largos, mostra uma grande ave de rapina. Dá pra sentir o medo e o respeito do artista." -- Terror of the Desert Skies
+q[78830] = "O desenho lembra a história de Gharrik, uma grande ave que reina sobre os Ermos como predadora máxima." -- Terror of the Desert Skies
+q[708] = "A caixa preta está toda corroída, como se tivesse ficado muito tempo no estômago do condor. No verso, um símbolo." -- The Black Box
+q[81900] = "A gravura mostra uma fera de duas cabeças saindo do Portal Negro e cuspindo fogo vil. Embaixo: 'Calefactus, o Liberto'." -- The Burning Beast
+q[692] = "O Pergaminho de Myzrael pode trazer a Myzrael à superfície, e aí todos estão em apuros. Ou talvez já seja tarde." -- The Lost Fragments
+q[4062] = "Os fragmentos elementais têm as iniciais L.G.A. e uma marca de ranque. As máquinas destruídas nas Estepes Ardentes eram 'Ranque IV'." -- The Rise of the Machines
+q[735] = "Alguém tem um exemplar sobrando do Compêndio de Yagyin, e ajuda, porque é assim que eles prosperam." -- The Star, the Hand and the Heart
+q[734] = "O inventor precisa de uma engrenagem número 5." -- This Is Going to Be Hard
+q[777] = "Pronto. O ajudante vai ficar ali, atrás de alguma proteção, e convida você a fazer o mesmo." -- This Is Going to Be Hard
+q[778] = "Os grilhões estão prontos, e o inventor vai invocar um elemental poderoso pra mostrar a mistura perfeita de alquimia, engenharia e arcano." -- This Is Going to Be Hard
+q[727] = "A tábua conta muito, mas não o bastante. Há um compêndio escrito por Yagyin, e os sábios mais eruditos de Altaforja guardam um." -- To Ironforge for Yagyin's Digest
+q[728] = "A tábua conta muito, mas não o bastante. Há um compêndio escrito por Yagyin, e os mais eruditos da Cidade Baixa guardam um." -- To the Undercity for Yagyin's Digest
+q[717] = "Não dá pra garantir que os dracos Neraçoite e Hematus continuem presos em Lethlor: dragões negros vivem lá e os ogros roubaram o Signo da Terra." -- Tremors of the Earth
+q[732] = "O mestre Krasus, do Kirin Tor, mandou o mago pôr fim ao problema que se forma na Ravina Lethlor." -- Tremors of the Earth

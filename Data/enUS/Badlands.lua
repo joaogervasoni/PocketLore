@@ -1,0 +1,63 @@
+local _, ns = ...
+local zones = ns.Zones("enUS")
+
+zones[3] = { places = {
+    [3] = "A desert of red stone, hot and full of predators. The dwarves dig up titan ruins here, and the Shadowforge Dark Iron kill anyone who gets close.", -- Badlands
+    [340] = "The Horde's post in the Badlands, where the outrunners set out from.", -- Kargath
+    [338] = "The Dark Iron fortress in the Badlands. Ragnaros sent an ambassador here to watch over the digs at Uldaman.", -- Angor Fortress
+    [339] = "A ravine where two black drakes, Blacklash and Hematus, are held prisoner. Black dragons have moved in around them.", -- Lethlor Ravine
+    [346] = "Prospector Hammertoe's dig, attacked by the Dark Iron. Nearly everyone died.", -- Hammertoe's Digsite
+    [345] = "Where Prospector Agmond, who ran the Badlands digs, stopped reporting.", -- Agmond's End
+    [341] = "A camp of ogres looting the equipment the dwarves abandoned fleeing Uldaman.", -- Camp Kosh
+    [347] = "An ogre grotto in the Badlands.", -- Dustbelch Grotto
+} }
+
+local q = {}
+zones[3].quests = q
+
+q[719] = "The Shadowforge Dark Iron attacked the dig and killed nearly everyone. The dwarf lost everything, his tools included." -- A Dwarf and His Tools
+q[720] = "Scribbled in chalk on the map: 'Ryedol, they're taking me to Uldaman. Send help. Hammertoe.'" -- A Sign of Hope
+q[762] = "Ragnaros sent Ambassador Infernus to Angor Fortress to watch over the Shadowforge searching for artifacts in Uldaman." -- An Ambassador of Evil
+q[2258] = "A well-known alchemist needs to restock ingredients found only in the Badlands." -- Badlands Reagent Run
+q[2203] = "The request is dangerous: vessels that drain the blood of a scorched guardian dragon. In exchange comes the potion's recipe." -- Badlands Reagent Run II
+q[703] = "The barbecued buzzard wings are famous: rich sauce, tangy meat, and the smell brings the hungry running from miles away." -- Barbecued Buzzard Wings
+q[782] = "In the Second War the Horde allied with Deathwing, and two of his lieutenants were imprisoned in Lethlor Ravine. Someone has to make sure they still are." -- Broken Alliances
+q[793] = "The Seal of the Earth is held by three runestones, in the Pillars of Diamond, Opal and Amethyst in Lethlor Ravine." -- Broken Alliances
+q[713] = "Nothing keeps an engine from overheating like Frost Oil. It cools and lubricates like nothing else." -- Coolant Heads Prevail
+q[1419] = "Have you felt the Badlands' heat? The coyotes here are tough and bold enough to steal." -- Coyote Thieves
+q[3821] = "An envoy went to look into strange rituals by the Firegut ogres in the Burning Steppes and vanished three weeks ago." -- Dreadmaul Rock
+q[706] = "The apprentice learned from his master how to enchant weapons with fire. The master was last seen at a hunters' smithy in Lordaeron." -- Fiery Blaze Enchantments
+q[738] = "Prospector Agmond ran the Badlands digs and hasn't reported in weeks." -- Find Agmond
+q[737] = "Take great care with this book, and keep it from unfriendly hands. It holds many truths, and the truth can burn." -- Forbidden Knowledge
+q[714] = "The inventor barely looks up, distracted by his work. If you're ever in Kharanos, there's a job for you." -- Gyro... What?
+q[715] = "Lotwil's parts may be the least of the worries. Better to have a healing potion and an invisibility potion ready, just in case." -- Liquid Stone
+q[97821] = "A relic fell from the elemental's core that, tilted in your hand, vanishes by reflecting the desert around it." -- Mirage Mirror
+q[718] = "In the rush to leave Uldaman, the dwarves abandoned wagons and crates, and the Camp Kosh ogres pounced on them." -- Mirages
+q[739] = "The trail of blood shows Agmond crawled quite a way before he died. On the rock, one word: 'Murdaloc'." -- Murdaloc
+q[725] = "What you saw has to reach Advisor Belgrum, along with the note." -- Passing Word of a Threat
+q[726] = "Belgrum's eyes widen as he reads. Evil tidings, and the historian may act on the king's authority." -- Passing Word of a Threat
+q[705] = "A short goblin survives in the Badlands by being tricky: he knows how to make flash bombs, and for that he needs pearls." -- Pearl Diving
+q[723] = "Wounded, Hammertoe asks that his amulet reach Ryedol. He'll know what to do." -- Prospect of Faith
+q[724] = "The one who'd know is Historian Karnik, in Ironforge, who was searching for Uldaman's artifacts with Hammertoe." -- Prospect of Faith
+q[1420] = "A fresh report for Helgrum, in Stonard. Don't lose your way or fall to the enemy." -- Report to Helgrum
+q[97617] = "The Explorers' League hasn't had much luck in the Badlands, but the dwarf knows there are artifacts around here." -- Safety Checks
+q[733] = "Without materials to build defenses, there's no staying here. The local ogres are well equipped." -- Scrounging
+q[716] = "The inventor is cheap, so his helper makes you something for your trouble, which might even protect you from the next invention." -- Stone Is Better than Cloth
+q[710] = "The shackles of elemental binding will let mages summon even more powerful elementals." -- Study of the Elements: Rock
+q[711] = "The next parts take more strength: large stone slabs from the rock elementals." -- Study of the Elements: Rock
+q[712] = "One more part: the bracers from the greater rock elementals." -- Study of the Elements: Rock
+q[97663] = "Some rocks in the Dustbowl had carvings. The scholar made rubbings to study, and the ogres noticed." -- Supplies and Studies
+q[78823] = "The drawing, in rough broad strokes, shows a great bird of prey. You can feel the artist's fear and awe." -- Terror of the Desert Skies
+q[78830] = "The drawing recalls the story of Gharrik, a great bird that rules the Badlands as the top predator." -- Terror of the Desert Skies
+q[708] = "The black box is pitted all over, as if it sat in the condor's stomach a long time. On the back, a symbol." -- The Black Box
+q[81900] = "The carving shows a two-headed beast emerging from the Dark Portal, spewing fel fire. Below: 'Calefactus the Unleashed'." -- The Burning Beast
+q[692] = "The Scroll of Myzrael can pull Myzrael to the surface, and then everyone's in trouble. Or maybe it's already too late." -- The Lost Fragments
+q[4062] = "The elemental shards carry the initials G.L.A. and a rank marking. The machines destroyed in the Burning Steppes were 'Rank IV'." -- The Rise of the Machines
+q[735] = "Someone has a spare copy of Yagyin's Digest, and helps, because that's how they flourish." -- The Star, the Hand and the Heart
+q[734] = "The inventor needs a cog number 5." -- This Is Going to Be Hard
+q[777] = "Here you go. The helper will be over there, behind cover, and invites you to do the same." -- This Is Going to Be Hard
+q[778] = "The shackles are done, and the inventor will summon a powerful elemental to show the perfect blend of alchemy, engineering and the arcane." -- This Is Going to Be Hard
+q[727] = "The tablet tells much, but not enough. There's a digest Yagyin wrote, and the most learned in Ironforge keep a copy." -- To Ironforge for Yagyin's Digest
+q[728] = "The tablet tells much, but not enough. There's a digest Yagyin wrote, and the most learned in Undercity keep a copy." -- To the Undercity for Yagyin's Digest
+q[717] = "There's no guarantee the drakes Blacklash and Hematus stay imprisoned in Lethlor: black dragons live there and the ogres stole the Sign of the Earth." -- Tremors of the Earth
+q[732] = "His master Krasus, of the Kirin Tor, sent the mage to end the trouble brewing in Lethlor Ravine." -- Tremors of the Earth

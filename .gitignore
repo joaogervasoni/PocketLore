@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.swp
+
+# ambiente local
+scripts/
+CLAUDE.md
+tools/ref/
+dist/
+.emmyrc.json
+TODO.md
+tools/

@@ -1,0 +1,63 @@
+local _, ns = ...
+local zones = ns.Zones("esES")
+
+zones[3] = { places = {
+    [3] = "Un desierto de piedra roja, caluroso y lleno de depredadores. Los enanos excavan aquí ruinas de los titanes, y los Hierro Negro del clan Forjatiniebla matan a cualquiera que se acerque.", -- Badlands
+    [340] = "El puesto de la Horda en las Tierras Inhóspitas, de donde salen los exploradores.", -- Kargath
+    [338] = "La fortaleza de los Hierro Negro en las Tierras Inhóspitas. Ragnaros mandó aquí a un embajador para vigilar las excavaciones de Uldaman.", -- Angor Fortress
+    [339] = "Un barranco donde están presos dos dracos negros, Cinchoscura y Hematus. A su alrededor se han instalado dragones negros.", -- Lethlor Ravine
+    [346] = "La excavación del prospector Piemartillo, atacada por los Hierro Negro. Murieron casi todos.", -- Hammertoe's Digsite
+    [345] = "Aquí dejó de dar noticias el prospector Agmond, que dirigía las excavaciones de las Tierras Inhóspitas.", -- Agmond's End
+    [341] = "Un campamento de ogros que saquean el equipo que los enanos abandonaron al huir de Uldaman.", -- Camp Kosh
+    [347] = "Una gruta de ogros en las Tierras Inhóspitas.", -- Dustbelch Grotto
+} }
+
+local q = {}
+zones[3].quests = q
+
+q[719] = "Los Hierro Negro del clan Forjatiniebla atacaron la excavación y mataron a casi todos. El enano lo perdió todo, hasta sus herramientas." -- A Dwarf and His Tools
+q[720] = "Garabateado con tiza en el mapa: 'Ryedol, me llevan a Uldaman. Manda ayuda. Piemartillo.'" -- A Sign of Hope
+q[762] = "Ragnaros mandó al embajador Infernus a la Fortaleza de Angor para vigilar a los Forjatiniebla mientras buscan artefactos en Uldaman." -- An Ambassador of Evil
+q[2258] = "Un alquimista muy conocido necesita reponer ingredientes que solo se encuentran en las Tierras Inhóspitas." -- Badlands Reagent Run
+q[2203] = "El encargo es peligroso: vasijas que extraen la sangre de un dragón guardián abrasado. A cambio, recibes la receta de la poción." -- Badlands Reagent Run II
+q[703] = "Las alas de águila ratonera a la parrilla son famosas: salsa sabrosa, carne con un toque ácido, y el olor atrae a los hambrientos desde kilómetros." -- Barbecued Buzzard Wings
+q[782] = "En la Segunda Guerra la Horda se alió con Alamuerte, y dos de sus lugartenientes quedaron presos en el Barranco Lethlor. Alguien tiene que asegurarse de que siguen ahí." -- Broken Alliances
+q[793] = "El Sello de la Tierra se sostiene con tres piedras rúnicas, en el Pilar de Diamante, el de Ópalo y el de Amatista del Barranco Lethlor." -- Broken Alliances
+q[713] = "Nada evita que un motor se recaliente como el aceite escarchado. Enfría y lubrica como ningún otro." -- Coolant Heads Prevail
+q[1419] = "¿Has sentido el calor de las Tierras Inhóspitas? Los coyotes de aquí son duros y tan atrevidos que hasta roban." -- Coyote Thieves
+q[3821] = "Un enviado fue a investigar unos rituales extraños de los ogros Pirontraña en Las Estepas Ardientes y desapareció hace tres semanas." -- Dreadmaul Rock
+q[706] = "El aprendiz aprendió de su maestro a encantar armas con fuego. Al maestro lo vieron por última vez en una herrería de cazadores en Lordaeron." -- Fiery Blaze Enchantments
+q[738] = "El prospector Agmond dirigía las excavaciones de las Tierras Inhóspitas y lleva semanas sin dar noticias." -- Find Agmond
+q[737] = "Cuida mucho este libro y mantenlo lejos de manos enemigas. Guarda muchas verdades, y la verdad puede quemar." -- Forbidden Knowledge
+q[714] = "El inventor apenas levanta la vista, distraído con su trabajo. Si alguna vez pasas por Kharanos, hay un trabajo para ti." -- Gyro... What?
+q[715] = "Las piezas de Lotwil quizá sean lo de menos. Mejor tener a mano una poción de curación y una de invisibilidad, por si acaso." -- Liquid Stone
+q[97821] = "Del núcleo del elemental cayó una reliquia que, al inclinarla en la mano, desaparece reflejando el desierto que la rodea." -- Mirage Mirror
+q[718] = "Con las prisas por salir de Uldaman, los enanos abandonaron carros y cajas, y los ogros del Asentamiento Kosh se lanzaron sobre ellos." -- Mirages
+q[739] = "El rastro de sangre muestra que Agmond se arrastró un buen trecho antes de morir. En la roca, una palabra: 'Murdaloc'." -- Murdaloc
+q[725] = "Lo que viste tiene que llegar al consejero Belgrum, junto con la nota." -- Passing Word of a Threat
+q[726] = "Belgrum abre mucho los ojos al leer. Son malas noticias, y el historiador puede actuar con la autoridad del rey." -- Passing Word of a Threat
+q[705] = "Un goblin bajito sobrevive en las Tierras Inhóspitas a base de astucia: sabe hacer bombas de destello, y para eso necesita perlas." -- Pearl Diving
+q[723] = "Herido, Piemartillo pide que su amuleto llegue a Ryedol. Él sabrá qué hacer." -- Prospect of Faith
+q[724] = "Quien lo sabría es Karnik el Historiador, en Forjaz, que buscaba los artefactos de Uldaman con Piemartillo." -- Prospect of Faith
+q[1420] = "Un informe reciente para Helgrum, en Rocal. No te pierdas ni caigas en manos del enemigo." -- Report to Helgrum
+q[97617] = "La Liga de Exploradores no ha tenido mucha suerte en las Tierras Inhóspitas, pero el enano sabe que por aquí hay artefactos." -- Safety Checks
+q[733] = "Sin materiales para levantar defensas, aquí no hay quien se quede. Los ogros de la zona están bien equipados." -- Scrounging
+q[716] = "El inventor es tacaño, así que su ayudante te hace algo por las molestias, que hasta podría protegerte del próximo invento." -- Stone Is Better than Cloth
+q[710] = "Los grilletes de vínculo elemental permitirán a los magos invocar elementales todavía más poderosos." -- Study of the Elements: Rock
+q[711] = "Las siguientes piezas requieren más fuerza: losas de piedra grandes de los elementales de piedra." -- Study of the Elements: Rock
+q[712] = "Una pieza más: los brazales de los elementales de piedra mayores." -- Study of the Elements: Rock
+q[97663] = "Algunas rocas de Terraseca tenían grabados. El erudito hizo calcos para estudiarlos, y los ogros se dieron cuenta." -- Supplies and Studies
+q[78823] = "El dibujo, de trazos toscos y anchos, muestra una gran ave rapaz. Se nota el miedo y el asombro de quien lo hizo." -- Terror of the Desert Skies
+q[78830] = "El dibujo recuerda la historia de Gharrik, una gran ave que reina en las Tierras Inhóspitas como el mayor depredador." -- Terror of the Desert Skies
+q[708] = "La caja negra está llena de picaduras, como si hubiera pasado mucho tiempo en el estómago del cóndor. Por detrás, un símbolo." -- The Black Box
+q[81900] = "El grabado muestra una bestia de dos cabezas saliendo de El Portal Oscuro y escupiendo fuego vil. Debajo: 'Calefactus the Unleashed'." -- The Burning Beast
+q[692] = "El Pergamino de Myzrael puede traer a Myzrael a la superficie, y entonces todos estarán en apuros. O quizá ya sea demasiado tarde." -- The Lost Fragments
+q[4062] = "Los fragmentos elementales llevan las iniciales G.L.A. y una marca de rango. Las máquinas destruidas en Las Estepas Ardientes eran de 'Rango IV'." -- The Rise of the Machines
+q[735] = "Alguien tiene una copia de sobra del Compendio de Yagyin y te ayuda, porque así es como prosperan." -- The Star, the Hand and the Heart
+q[734] = "El inventor necesita un engranaje número 5." -- This Is Going to Be Hard
+q[777] = "Aquí tienes. El ayudante estará por allí, a cubierto, y te invita a hacer lo mismo." -- This Is Going to Be Hard
+q[778] = "Los grilletes están listos, y el inventor va a invocar a un elemental poderoso para mostrar la mezcla perfecta de alquimia, ingeniería y arcano." -- This Is Going to Be Hard
+q[727] = "La tablilla cuenta mucho, pero no lo suficiente. Hay un compendio que escribió Yagyin, y los más sabios de Forjaz guardan una copia." -- To Ironforge for Yagyin's Digest
+q[728] = "La tablilla cuenta mucho, pero no lo suficiente. Hay un compendio que escribió Yagyin, y los más sabios de Entrañas guardan una copia." -- To the Undercity for Yagyin's Digest
+q[717] = "Nada garantiza que los dracos Cinchoscura y Hematus sigan presos en Lethlor: allí viven dragones negros y los ogros robaron el Signo de la Tierra." -- Tremors of the Earth
+q[732] = "Su maestro Krasus, del Kirin Tor, mandó al mago a acabar con los problemas que se están gestando en el Barranco Lethlor." -- Tremors of the Earth

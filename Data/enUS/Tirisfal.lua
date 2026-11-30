@@ -1,0 +1,164 @@
+local _, ns = ...
+local zones = ns.Zones("enUS")
+
+zones[85] = { places = {
+    [85] = "The glades north of the old capital of Lordaeron. Gray, quiet and full of the dead, now home to the Forsaken.", -- Tirisfal Glades
+    [154] = "The graveyard where the Forsaken wake up, free from the Lich King.", -- Deathknell
+    [152] = "The wall that holds back the Plaguelands from Tirisfal. The Deathguard never rests here.", -- The Bulwark
+    [153] = "What's left of the capital of Lordaeron, where Arthas killed his own father.", -- Ruins of Lordaeron
+    [155] = "A cave full of spiders near Deathknell.", -- Night Web's Hollow
+    [156] = "The Solliden farm, overrun with the dead.", -- Solliden Farmstead
+    [157] = "The mills of the Agamand family, the richest in Tirisfal. Now the Scourge holds them.", -- Agamand Mills
+    [158] = "The crypt of the Agamand family, where the Scourge dug in.", -- Agamand Family Crypt
+    [159] = "The Forsaken town in the middle of Tirisfal, with an inn that still serves drinks.", -- Brill
+    [2118] = "Brill's town hall, where the Forsaken run the town.", -- Brill Town Hall
+    [2119] = "The Gallows' End Tavern, in Brill.", -- Gallows' End Tavern
+    [160] = "Old gardens where the wind whispers.", -- Whispering Gardens
+    [161] = "A quiet terrace for the dead to rest.", -- Terrace of Repose
+    [162] = "A lake in the north of Tirisfal. A lich lives on its island.", -- Brightwater Lake
+    [163] = "The retreat of Gunther, an old student of Dalaran.", -- Gunther's Retreat
+    [164] = "Garren's haunt, a farm the dead won't leave.", -- Garren's Haunt
+    [165] = "The Balnir farm, gone to weeds and plague.", -- Balnir Farmstead
+    [166] = "An old manor, cold to the bone.", -- Cold Hearth Manor
+    [167] = "A Scarlet Crusade outpost in Tirisfal.", -- Crusader Outpost
+    [168] = "The northern coast of Tirisfal.", -- The North Coast
+    [169] = "A shore where the waves whisper.", -- Whispering Shore
+    [173] = "Faol's rest, a burial place in the north.", -- Faol's Rest
+    [459] = "A Scarlet watch post on the hills.", -- Scarlet Watch Post
+    [810] = "A still pond in Tirisfal.", -- Stillwater Pond
+    [811] = "A vale of bad dreams.", -- Nightmare Vale
+    [812] = "A vale full of venomous spiders.", -- Venomweb Vale
+    [2117] = "A shadowy grave by Brill.", -- Shadow Grave
+    [2399] = "The sea north of Tirisfal.", -- The Great Sea
+    [16602] = "Bandarion Keep, where Forsaken paladins of the Argent Dawn keep the Light.", -- Bandarion Keep
+    [16616] = "A forest where the trees whisper.", -- Whispering Forest
+    [16881] = "Shadowvale, a quiet village known for its elixir before the Scourge came.", -- Shadowvale
+} }
+
+zones[1497] = { places = {
+    [1497] = "The city under the ruins of Lordaeron, built as royal crypts and sewers. Now the capital of the Forsaken and of Sylvanas, the Dark Lady.", -- Undercity
+} }
+
+zones[16611] = { places = {
+    [16611] = "The ruined capital of Lordaeron, above the Undercity.", -- Ruins of Lordaeron
+    [16612] = "The king's alley in the ruins.", -- King's Alley
+    [16614] = "The old graveyard of Lordaeron.", -- Lordaeron Graveyard
+    [16615] = "A lookout over Lordamere Lake.", -- Lordamere Overlook
+    [16617] = "The old market street, empty for years.", -- Market Street
+} }
+
+local q = {}
+zones[85].quests = q
+
+q[361] = "A letter from Thurman, eldest son of Gregor Agamand, to a Yvette Farthing. It never arrived." -- A Letter Undelivered
+q[98389] = "Yes, a paladin. Not even death stops the Light." -- A Light in the Darkness
+q[367] = "Sylvanas called on the Royal Apothecary Society for a new plague." -- A New Plague
+q[368] = "The experiments need more ingredients for the new plague." -- A New Plague
+q[369] = "An old text says an ancient plague will help." -- A New Plague
+q[492] = "Another dwarf mountaineer was captured. The Apothecary has plans for him." -- A New Plague
+q[5901] = "To hurt the Scarlet Crusade, take their precious lumber mill." -- A Plague Upon Thee
+q[5902] = "Now that there are plenty of termites, take this barrel to the Northridge Lumber Mill." -- A Plague Upon Thee
+q[404] = "The Scourge slipped into Tirisfal near the old bridge west of Brill." -- A Putrid Task
+q[96896] = "They fought the Scourge when Naxxramas attacked the Undercity. They lost many good people." -- A Righteous Cause
+q[8] = "Hey, mate! Do a favor for a guy who's fought more than his share of zombies?" -- A Rogue's Deal
+q[590] = "Money? He doesn't owe you any money! Oh, you want to fight then?" -- A Rogue's Deal
+q[96997] = "Looking for a mount? The Forsaken ride skeletal horses." -- A Steed in Death as They Were in Life
+q[99211] = "Back already? You've had quite a journey." -- An Epic Ride
+q[99152] = "The Tarnished in Shadowvale are a problem, but the cellars below are worse." -- As Above, So Below
+q[370] = "Executor Arren's documents have what's needed to wipe the humans out." -- At War With The Scarlet Crusade
+q[371] = "The war goes on and the Scarlet Crusade keeps growing." -- At War With The Scarlet Crusade
+q[372] = "Crusaders are raiding from the ruined tower in the north, past Faol's Rest." -- At War With The Scarlet Crusade
+q[427] = "Arren's documents are the break they needed against the Scarlet Crusade." -- At War With The Scarlet Crusade
+q[96899] = "You did a great thing for the Argent Dawn today. Ever heard of Bandarion Keep?" -- Bandarion Keep
+q[354] = "The Agamands were the richest family in Tirisfal. He worked their mills before the plague." -- Deaths in the Family
+q[445] = "Time is a luxury for those who serve Sylvanas." -- Delivery to Silverpine Forest
+q[99134] = "You're not Deathguard, so you haven't disappointed him yet." -- Discipline
+q[5482] = "That thing is out there picking the wrong weeds!" -- Doom Weed
+q[365] = "A fledgling. To prove yourself to the Dark Lady you have to learn a lot." -- Fields of Grief
+q[407] = "Harmless pumpkins? Not quite. They're part of the war." -- Fields of Grief
+q[359] = "He needs a fresh report from the Deathguard waystation to the east." -- Forsaken Duties
+q[5481] = "Master want weeds. Us got big hands, not good at picking. You help, we no hurt you." -- Gordo's Task
+q[358] = "The Mass Graves were dug for the huge number of dead. Now someone is robbing them." -- Graverobbers
+q[97558] = "Nobody talks about what happens when an undead gets hurt. How does dead skin heal?" -- Hides for the Forsaken
+q[97203] = "You're seasoned enough to learn to ride a skeletal horse, for a fee." -- Learning to Ride
+q[98545] = "Deliver this letter to an old friend of his in the Undercity." -- Leonid's Letter
+q[6395] = "Marla Fipps lived with her husband Samuel before the plague. Samuel didn't make it." -- Marla's Last Wish
+q[380] = "Getting resources is one of their biggest struggles. Gold was scarce even before." -- Night Web's Hollow
+q[99141] = "The Dark Lady demands her will be done perfectly." -- Patience
+q[374] = "Tirisfal is crawling with Scarlet Crusaders. Varimathras wants proof you've been killing them." -- Proof of Demise
+q[409] = "You say you're free of the Lich King, and Bethor's enchantment on the book agrees." -- Proving Allegiance
+q[3901] = "You showed potential. Now let's see you under pressure, against the Rattlecage skeletons." -- Rattling the Rattlecages
+q[356] = "The defenders of the Bulwark are always on alert, but sometimes the Scourge gets through." -- Rear Guard Patrol
+q[99156] = "A new report: a rogue abomination is wandering around." -- Rear Guard Patrol
+q[96898] = "Not long ago Naxxramas came down on this city to wipe out the Forsaken." -- Remnants of War
+q[366] = "He, Gunther and Thule Ravenclaw were friends and students. Now Thule serves the Scourge." -- Return the Book
+q[360] = "Go back to Magistrate Sevren with the information, and be quick." -- Return to the Magistrate
+q[363] = "About time you woke up. They were about to toss you into the fire with the others." -- Rude Awakening
+q[3902] = "Looking to be useful? They need fresh supplies from the ground." -- Scavenging Deathknell
+q[99144] = "Light bless you for finding her. She was taking a message from Bandarion Keep to Brill." -- Seeking Refuge
+q[355] = "You gave him the Agamands' remains and his revenge. But the mills still hold a threat." -- Speak with Sevren
+q[86784] = "His associate Eleanor Shackleton survives the wild, weather and monsters." -- Sticks and Bones
+q[99208] = "Time to master the steed of a true Forsaken: the skeletal warhorse." -- Swift as the Wind
+q[95314] = "Before the Scourge, Shadowvale was known for its Whispering Elixir." -- That Shadowvale Green Elixir
+q[96895] = "Two Argent Dawn emissaries just passed through. He doesn't mind them, but still." -- The Argent Emissary
+q[375] = "It's so cold now. The plague crawls through her veins like an icy serpent." -- The Chill of Death
+q[96897] = "The Scourge is a blight, and their living servants are the worst." -- The Cult of the Damned
+q[376] = "She tends the wounded, makes armor and helps Shadow Priest Sarvis." -- The Damned
+q[408] = "The Scourge's strongest point at the mills is the Agamand Family Crypt." -- The Family Crypt
+q[362] = "Devlin Agamand was the younger son, and in life the two brothers couldn't be more different." -- The Haunted Mills
+q[93030] = "He was once a knight of the Light, like you. Then he died. You have that in common." -- The Knight of Mourning
+q[426] = "The Scourge wants a base at the Agamand Mills. If they get it, more attacks will follow." -- The Mills Overrun
+q[364] = "The Forsaken are at war with the Lich King's army of mindless dead." -- The Mindless Ones
+q[99153] = "Word travels fast. He heard about the cultists you dealt with." -- The One That Got Away
+q[405] = "Bethor Iceshard, a powerful mage of the Undercity, wants an agent sent to him." -- The Prodigal Lich
+q[411] = "Take this Nether Gem to his old friend Bethor. He has much to say." -- The Prodigal Lich Returns
+q[382] = "A Scarlet Crusade messenger left the Monastery. He has to be stopped." -- The Red Messenger
+q[381] = "Progress in the mine, thanks to you. Now the Scarlet Crusade." -- The Scarlet Crusade
+q[99142] = "Heading east toward the Balnir farm? There's more to do. Good help is hard to find." -- Tomb Weed
+q[383] = "Take this to Executor Zygand in Brill. With it they'll handle the Crusade." -- Vital Intelligence
+q[398] = "Wanted: Maggot Eye! A foul beast even for a gnoll, sentenced to death." -- WANTED: Maggot Eye
+q[5847] = "A thank-you gift for the Collector's Edition: a little companion for the road." -- Welcome!
+q[95328] = "Against your better judgment, you scrape up the squirming remains. Someone in the Undercity might want them." -- Whispering Horror Residue
+
+local a = {}
+zones[1497].quests = a
+
+a[4294] = "Un'Goro Crater is a magnificent place: lush, vibrant, full of strange life. And ooze." -- ... and a Batch of Ooze
+a[4293] = "Felwood is far north of the Barrens. There, slimes gather around the poisoned pools." -- A Sample of Slime...
+a[3784] = "The Cenarion Circle in Thunder Bluff is very interested in something you might help with." -- Assisting Arch Druid Runetotem
+a[232] = "The Royal Apothecary Society needs you. Listen close and you both profit." -- Errand for Apothecary Zinge
+a[238] = "The kit is ready. Apothecary Zinge will want it right away." -- Errand for Apothecary Zinge
+a[2995] = "Quel'Danil Lodge is where the high elves of the Hinterlands send their messages." -- Lines of Communication
+a[4642] = "Here's the ooze made from the Felwood samples. Take it to Un'Goro." -- Melding of Influences
+a[97891] = "Quick! Take this potion across the slime canal to Doctor Martin Felben!" -- Prompt Potion Runner
+a[864] = "The power source is safely out and the data saved. Safe travels." -- Return to Apothecary Zinge
+a[1358] = "A colleague in Kalimdor is studying what Lordaeron poisons do to Kalimdor's beasts." -- Sample for Helbrim
+a[3568] = "See that sick-looking tauren behind him? She was in Azshara recently." -- Seeping Corruption
+a[3569] = "Give this to Thersa. Maybe it cures her, maybe not. Only one way to find out." -- Seeping Corruption
+a[5961] = "It pleases her to see the battle hardened join the cause." -- The Champion of the Banshee Queen
+a[495] = "Mug'Thol and his ogres were sent to Alterac to get the Crown of Will for Sylvanas." -- The Crown of Will
+a[5049] = "The person you seek, who should get the parcel, is Jeremiah." -- The Jeremiah Blues
+a[357] = "A lich lives on the island in Brightwater Lake. He's free-willed, but thinks every other undead is a Scourge slave and attacks anyone who comes close." -- The Lich's Identity
+a[1004] = "The Cenarion Circle wants help exploring the new frontier." -- The New Frontier
+a[736] = "You need Yagyin's Digest? Planning another flock? Of course he'll help." -- The Star, the Hand and the Heart
+a[97985] = "Fascinating, aren't they? The first time she's seen the secrets of making an abomination." -- Thundering Hearts
+a[1164] = "Kenata still lives, her family healthy and happy while he suffers." -- To Steal From Thieves
+a[97290] = "You... abomination... why should... help you... go away..." -- Unending Torment
+a[1359] = "The wolf hearts have a toxicity never seen before. Interesting." -- Zinge's Delivery
+
+local b = {}
+zones[16611].quests = b
+
+b[92401] = "Her husband Edward didn't come back from his weekly visit to the graveyard in the ruins." -- A Frightened Request
+b[95250] = "Can't you see there's a war to win? His master already charged in." -- Abominable Creatures
+b[95195] = "An old Alliance insignia from a soldier of Lordaeron. The ruins must be full of them." -- Bloodied Insignia
+b[95189] = "A worn crest of Lordaeron. With so few relics left, someone in Stormwind would want it." -- Crest of Lordaeron
+b[95204] = "A worn crest of Lordaeron. With so few relics left, someone in the Undercity would want it." -- Crest of Lordaeron
+b[92421] = "A Forsaken paladin does the Dark Lady's will and also looks after her people." -- Light's Justice
+b[92415] = "A torn, stained bundle of letters that survived the graveyard." -- Remember That I Love You
+b[95216] = "Welcome to the Apothecarium, the most vital organ of the Undercity!" -- The New Plague
+b[92422] = "An unholy fog has taken the Lordamere Overlook." -- The Wrath of Rath'mael
+b[97288] = "As the creature falls, its head rolls off. It's been sewn back on several times." -- Unending Torment
+b[97289] = "They make abomination heads all the time, but this one belonged to a Grand Marshal of the Alliance." -- Unending Torment
+b[97291] = "The head is back on. Now bind it to the Dark Lady's will." -- Unending Torment
+b[97292] = "A lovely serum their new guest will find very... stimulating." -- Unending Torment

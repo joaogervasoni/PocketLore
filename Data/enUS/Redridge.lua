@@ -1,0 +1,63 @@
+local _, ns = ...
+local zones = ns.Zones("enUS")
+
+zones[44] = { places = {
+    [44] = "Lakeshire lives under siege. The Blackrock orcs came down from the Burning Steppes in the north, gnolls took the hills, and Stormwind doesn't send the reinforcements the town asks for.", -- Redridge Mountains
+    [69] = "The town is besieged and the bridge, destroyed by the orcs, is still being rebuilt. Magistrate Solomon has already asked everyone he could for help.", -- Lakeshire
+    [68] = "The lake is famous for its spotted sunfish, a fish there's always a buyer for. The murlocs are fishing so much the docks fear running out.", -- Lake Everstill
+    [2099] = "The Blackrock orcs took the keep, and it's from here that the raids on Lakeshire come.", -- Stonewatch Keep
+    [70] = 2099, -- Stonewatch
+    [96] = "This is home to Morganth, a mage who uses the arcane to spread fear in Lakeshire.", -- Tower of Ilgalar
+    [1000] = "The valley in the east of the mountains is Shadowhide gnoll territory, and they answer to a mage.", -- Galardell Valley
+    [97] = "The mill sent the lumber to rebuild Lakeshire's bridge. It stopped because tarantulas took it over.", -- Alther's Mill
+    [996] = "A Blackrock camp north of Lakeshire, by the road to the Burning Steppes. This is where the Champions who lead each unit of the clan stay.", -- Render's Camp
+    [997] = "A pocket of orcs in southeastern Redridge, far from the rest of the clan. They say they work with the Blackrock of Stonewatch Keep.", -- Render's Valley
+    [1001] = "The southern road leads to Duskwood and Elwynn. Guards still patrol it, but gnolls already camp along the way.", -- Lakeridge Highway
+    [1002] = "The crossroads at the entrance to Redridge. The Azeroth Commerce Authority set up a trade post here.", -- Three Corners
+} }
+
+local q = {}
+zones[44].quests = q
+
+q[124] = "As if the orcs weren't enough, Verner Osgood has gnolls prowling the ridge behind his stable and taking the horses that stray." -- A Baying of Gnolls
+q[129] = "Darcy made lunch for Guard Parker, but he's on patrol on the road to Duskwood and she won't risk leaving town. Whoever takes it gets a lunch too." -- A Free Lunch
+q[94] = "The mage Theocritus has a rival, Morganth, who lives in the Tower of Ilgalar. He came up with a way to spy on him from afar and needs someone to take the glyph there." -- A Watchful Eye
+q[98386] = "Orcs, gnolls, murlocs: everything is delaying Foreman Oslow's bridge. Now the mill that sends the lumber was taken by tarantulas." -- Alther's Mill
+q[34] = "A boar Marshal Marris nicknamed Bellygrub trampled Martie's garden again. Daffodils will have to wait until next season." -- An Unwelcome Guest
+q[246] = "Lakeshire has no men to spare, but someone has to go see the gnolls camped along the southern road and report how many there are." -- Assessing the Threat
+q[98387] = "You can't fight a war without weapons. The Blackrock pushed in, but the camps below Stonewatch Keep hold their arms and supplies." -- Blackrock Blockade
+q[128] = "The Blackrock invaded the lands of the king of Stormwind. The leaders of each unit of the clan are called Champions, and the magistrate wants them all dead." -- Blackrock Bounty
+q[20] = "The Blackrock orcs came from the Burning Steppes and took Stonewatch Keep. From there they raid north of Lakeshire and keep the townsfolk penned in like cattle." -- Blackrock Menace
+q[131] = "Martie picked daffodils, her favorite flower. The bouquet is from Guard Parker to Darcy." -- Delivering Daffodils
+q[116] = "The orc invasion held up the liquor shipment and Lakeshire's tavern is nearly dry. The barkeep wants one from every corner: Stormwind, Darkshire, Goldshire and Westfall." -- Dry Times
+q[244] = "A guard patrolling the road saw gnoll camps to the north and east. Lakeshire needs to know they're gathering." -- Encroaching Gnolls
+q[3741] = "Hilary lost her necklace while fishing with her friend, and it must have fallen in the lake. Their parents won't let them swim there because there are mean things underwater." -- Hilary's Necklace
+q[126] = "The gnolls are still hunting in the hills above Lakeshire, and one howl is louder than the rest: Yowler's, their leader. Without him the pack scatters." -- Howling in the Hills
+q[248] = "Theocritus noticed Morganth is in conflict with the orcs of Stonewatch Keep and wants to know why. For that he needs another glyph, hidden in a tower next to the keep." -- Looking Further
+q[145] = "Magistrate Solomon wrote to Darkshire's mayor asking for the Night Watch, their trained guard, to help defend Lakeshire." -- Messenger to Darkshire
+q[146] = "Lord Ebonlocke thinks Solomon has gone mad. The Night Watch only exists because Stormwind abandoned Darkshire, and without it the town would fall before the guards left the forest." -- Messenger to Darkshire
+q[120] = "Lakeshire is under constant siege and will fall without reinforcements. Magistrate Solomon sends an urgent report to General Marcus Jonathan in Stormwind." -- Messenger to Stormwind
+q[121] = "The general is still waiting for the king's answer. For now there's just a letter to take back to the magistrate." -- Messenger to Stormwind
+q[143] = "Stormwind's army should have arrived by now and nobody knows why it hasn't. Solomon heard about Westfall's militia and will ask Gryan Stoutmantle for help." -- Messenger to Westfall
+q[144] = "Gryan reads the plea with a heavy heart: anyone who knew Westfall's war wouldn't expect help from the militia. It only exists because Stormwind abandoned them too." -- Messenger to Westfall
+q[219] = "Corporal Keeshan is what's left of a regiment slaughtered by the orcs. He took a blow to the head, woke up a prisoner in a cave and is too hurt to get back alone." -- Missing In Action
+q[249] = "Theocritus found out the plan: Morganth is after the Scythe of Elune, and may already have it. If so, the whole kingdom will feel it. Watching is no longer enough." -- Morganth
+q[150] = "Bigger and bigger groups of murlocs settled on the shores of Lake Everstill and fish nonstop. At this rate they'll empty the lake." -- Murloc Poachers
+q[92] = "Chef Breanna fed the whole Stormwind brigade in the last orc attack and was left with an empty pantry. Bring the ingredients and she'll make the goulash." -- Redridge Goulash
+q[119] = "The Goldshire smith agreed to send the 50 horseshoes. A note is tied to the crate, and he insists Verner read it." -- Return to Verner
+q[127] = "Lake Everstill is famous for its spotted sunfish, and there's always a buyer. If you can't fish, you can take them from the murlocs." -- Selling Fish
+q[115] = "The Blackrock brought shadowcasters, and with them midnight orbs, objects of demonic power that have already cost Redridge's defenders dearly." -- Shadow Magic
+q[98247] = "A torn label on the crate says it belongs to the Azeroth Commerce Authority and should go back to their post at Three Corners, in Redridge. The courier is paid for the trip." -- Shipping Label
+q[98407] = "The gnolls keep camping closer to the humans. They respect strength above all, so the idea is to bring down the worst of them and take their collars as trophies." -- Show of Force
+q[95816] = "A form from the Azeroth Commerce Authority that gives a craftsperson the right to put up signs advertising their trade across Azeroth." -- Sign Me Up!
+q[91] = "A mage named Morganth settled in eastern Redridge and controls the Shadowhide gnoll clan. Under Lakeshire law, aiding an enemy of the kingdom is punishable by death." -- Solomon's Law
+q[19] = "Blackrock outrunners and renegades are setting ambushes on the way between Lakeshire and Stonewatch Keep. The outrunners are led by an orc named Tharil'zun." -- Tharil'zun
+q[89] = "In the last orc invasion the town melted down its iron for bullets, swords and armor. The new shipment was stolen by gnolls, and the bridge was left without materials." -- The Everstill Bridge
+q[125] = "Oslow's tools were coming from Goldshire by wagon, but the bridge was blown. They put them on a boat, and the orcs hit the boat with a catapult. The toolbox is at the bottom of the lake." -- The Lost Tools
+q[118] = "Verner used so much iron outfitting Stormwind's guards that there's none left to shoe the stable's horses. He asks the Goldshire smith for horseshoes." -- The Price of Shoes
+q[178] = "A voice comes out of the pendant: it's the mage Theocritus, from Elwynn. The Shadowhide gnolls use these pendants to talk to their master, and he learned to use the same channel." -- Theocritus' Retrieval
+q[122] = "Verner will pay for the Goldshire horseshoes with black dragon whelp scales. They usually fly south of Lakeshire." -- Underbelly Scales
+q[130] = "Guard Parker wants to send Darcy flowers, but in secret: the herbalist can't know who they're from or who they're for." -- Visit the Herbalist
+q[169] = "Gath'Ilzogg led the taking of Stonewatch Keep and the raids on Lakeshire. He's holed up in the keep planning the next ones, and the magistrate pays for his head." -- WANTED: Gath'Ilzogg
+q[95999] = "Incinerator Gar'im leads a band of orcs in Render's Valley and seems to work with the Blackrock of Stonewatch Keep. He and his shadowcasters are dangerous." -- WANTED: Incinerator Gar'im
+q[180] = "Lieutenant Fangore leads the Shadowhide gnolls on Morganth's orders. The magistrate wants him dead, with his paw as proof." -- WANTED: Lieutenant Fangore

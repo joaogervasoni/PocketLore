@@ -1,0 +1,164 @@
+local _, ns = ...
+local zones = ns.Zones("esES")
+
+zones[85] = { places = {
+    [85] = "Los claros al norte de la antigua capital de Lordaeron. Grises, silenciosos y llenos de muertos, ahora son el hogar de los Renegados.", -- Tirisfal Glades
+    [154] = "El cementerio donde despiertan los Renegados, libres del rey Exánime.", -- Deathknell
+    [152] = "La muralla que separa las Tierras de la Peste de Tirisfal. Aquí la Guardia de la Muerte nunca descansa.", -- The Bulwark
+    [153] = "Lo que queda de la capital de Lordaeron, donde Arthas mató a su propio padre.", -- Ruins of Lordaeron
+    [155] = "Una cueva llena de arañas cerca de Camposanto.", -- Night Web's Hollow
+    [156] = "La granja de los Solliden, invadida por los muertos.", -- Solliden Farmstead
+    [157] = "Los molinos de la familia Agamand, la más rica de Tirisfal. Ahora están en manos de la Plaga.", -- Agamand Mills
+    [158] = "La cripta de la familia Agamand, donde se atrincheró la Plaga.", -- Agamand Family Crypt
+    [159] = "El pueblo de los Renegados en el centro de Tirisfal, con una posada que todavía sirve bebidas.", -- Brill
+    [2118] = "El concejo de Rémol, desde donde los Renegados gobiernan el pueblo.", -- Brill Town Hall
+    [2119] = "El Mesón La Horca, en Rémol.", -- Gallows' End Tavern
+    [160] = "Viejos jardines donde susurra el viento.", -- Whispering Gardens
+    [161] = "Un bancal tranquilo donde descansan los muertos.", -- Terrace of Repose
+    [162] = "Un lago en el norte de Tirisfal. En su isla vive un exánime.", -- Brightwater Lake
+    [163] = "El refugio de Gunther, que estudió en Dalaran hace tiempo.", -- Gunther's Retreat
+    [164] = "La granja de Garren, que los muertos no quieren abandonar.", -- Garren's Haunt
+    [165] = "La granja de los Balnir, comida por las malas hierbas y la peste.", -- Balnir Farmstead
+    [166] = "Una vieja mansión, fría hasta los huesos.", -- Cold Hearth Manor
+    [167] = "Una avanzada de la Cruzada Escarlata en Tirisfal.", -- Crusader Outpost
+    [168] = "La costa norte de Tirisfal.", -- The North Coast
+    [169] = "Una costa donde susurran las olas.", -- Whispering Shore
+    [173] = "La Tumba de Faol, un lugar de entierro en el norte.", -- Faol's Rest
+    [459] = "Un puesto de vigilancia Escarlata en las colinas.", -- Scarlet Watch Post
+    [810] = "Una charca tranquila en Tirisfal.", -- Stillwater Pond
+    [811] = "Una vega de pesadillas.", -- Nightmare Vale
+    [812] = "Una vega llena de arañas venenosas.", -- Venomweb Vale
+    [2117] = "Una tumba sombría junto a Rémol.", -- Shadow Grave
+    [2399] = "El mar al norte de Tirisfal.", -- The Great Sea
+    [16602] = "El Castillo Bandarion, donde unos paladines Renegados del Alba Argenta mantienen viva la Luz.", -- Bandarion Keep
+    [16616] = "Un bosque donde susurran los árboles.", -- Whispering Forest
+    [16881] = "Sombravalle, un pueblo tranquilo conocido por su elixir antes de que llegara la Plaga.", -- Shadowvale
+} }
+
+zones[1497] = { places = {
+    [1497] = "La ciudad bajo las ruinas de Lordaeron, construida como criptas reales y alcantarillas. Ahora es la capital de los Renegados y de Sylvanas, la Dama Oscura.", -- Undercity
+} }
+
+zones[16611] = { places = {
+    [16611] = "La capital en ruinas de Lordaeron, sobre Entrañas.", -- Ruins of Lordaeron
+    [16612] = "El Callejón del Rey, en las ruinas.", -- King's Alley
+    [16614] = "El viejo cementerio de Lordaeron.", -- Lordaeron Graveyard
+    [16615] = "Un mirador sobre el Lago Lordamere.", -- Lordamere Overlook
+    [16617] = "La vieja calle del mercado, vacía desde hace años.", -- Market Street
+} }
+
+local q = {}
+zones[85].quests = q
+
+q[361] = "Una carta de Thurman, el hijo mayor de Gregor Agamand, para una tal Yvette Lontananza. Nunca llegó." -- A Letter Undelivered
+q[98389] = "Sí, un paladín. Ni la muerte detiene a la Luz." -- A Light in the Darkness
+q[367] = "Sylvanas recurrió a la Sociedad Real de Boticarios para crear una nueva peste." -- A New Plague
+q[368] = "Los experimentos necesitan más ingredientes para la nueva peste." -- A New Plague
+q[369] = "Un viejo texto dice que una peste antigua puede ayudar." -- A New Plague
+q[492] = "Capturaron a otro montaraz enano. El boticario tiene planes para él." -- A New Plague
+q[5901] = "Para hacer daño a la Cruzada Escarlata, quítale su preciado aserradero." -- A Plague Upon Thee
+q[5902] = "Ahora que hay termitas de sobra, lleva este barril al Aserradero Crestanorte." -- A Plague Upon Thee
+q[404] = "La Plaga se coló en Tirisfal cerca del puente viejo, al oeste de Rémol." -- A Putrid Task
+q[96896] = "Lucharon contra la Plaga cuando Naxxramas atacó Entrañas. Perdieron a mucha buena gente." -- A Righteous Cause
+q[8] = "¡Eh, colega! ¿Le haces un favor a un tipo que ya ha luchado contra más zombis de la cuenta?" -- A Rogue's Deal
+q[590] = "¿Dinero? ¡Él no te debe ningún dinero! Ah, ¿así que quieres pelea?" -- A Rogue's Deal
+q[96997] = "¿Buscas montura? Los Renegados montan caballos esqueléticos." -- A Steed in Death as They Were in Life
+q[99211] = "¿Ya de vuelta? Menudo viaje has hecho." -- An Epic Ride
+q[99152] = "Los Tarnished de Sombravalle son un problema, pero los sótanos de abajo son peores." -- As Above, So Below
+q[370] = "Los documentos del ejecutor Arren tienen lo necesario para acabar con los humanos." -- At War With The Scarlet Crusade
+q[371] = "La guerra sigue y la Cruzada Escarlata no para de crecer." -- At War With The Scarlet Crusade
+q[372] = "Los cruzados atacan desde la torre en ruinas del norte, más allá de la Tumba de Faol." -- At War With The Scarlet Crusade
+q[427] = "Los documentos de Arren son la oportunidad que necesitaban contra la Cruzada Escarlata." -- At War With The Scarlet Crusade
+q[96899] = "Hoy hiciste algo grande por el Alba Argenta. ¿Has oído hablar del Castillo Bandarion?" -- Bandarion Keep
+q[354] = "Los Agamand eran la familia más rica de Tirisfal. Él trabajaba en sus molinos antes de la peste." -- Deaths in the Family
+q[445] = "El tiempo es un lujo para quienes sirven a Sylvanas." -- Delivery to Silverpine Forest
+q[99134] = "No eres de la Guardia de la Muerte, así que contigo todavía no se ha llevado ninguna decepción." -- Discipline
+q[5482] = "¡Esa cosa está ahí fuera recogiendo las hierbas que no son!" -- Doom Weed
+q[365] = "Se nota que acabas de empezar. Para demostrar tu valía a la Dama Oscura tienes mucho que aprender." -- Fields of Grief
+q[407] = "¿Calabazas inofensivas? No del todo. También forman parte de la guerra." -- Fields of Grief
+q[359] = "Necesita un informe reciente del puesto de la Guardia de la Muerte que hay al este." -- Forsaken Duties
+q[5481] = "Maestro querer hierbas. Nosotros manos grandes, no saber recoger. Tú ayudar, nosotros no hacer daño." -- Gordo's Task
+q[358] = "Las fosas comunes se cavaron para la enorme cantidad de muertos. Ahora alguien las está saqueando." -- Graverobbers
+q[97558] = "Nadie habla de lo que pasa cuando un no-muerto se hace daño. ¿Cómo se cura la piel muerta?" -- Hides for the Forsaken
+q[97203] = "Ya tienes experiencia suficiente para aprender a montar un caballo esquelético, pagando, claro." -- Learning to Ride
+q[98545] = "Entrega esta carta a un viejo amigo suyo en Entrañas." -- Leonid's Letter
+q[6395] = "Marla Fipps vivía con su marido Samuel antes de la peste. Samuel no sobrevivió." -- Marla's Last Wish
+q[380] = "Conseguir recursos es uno de sus mayores problemas. El oro ya escaseaba incluso antes." -- Night Web's Hollow
+q[99141] = "La Dama Oscura exige que su voluntad se cumpla a la perfección." -- Patience
+q[374] = "Tirisfal está plagado de cruzados Escarlata. Varimathras quiere pruebas de que los has estado matando." -- Proof of Demise
+q[409] = "Dices que te has librado del rey Exánime, y el encantamiento que Bethor puso en el libro lo confirma." -- Proving Allegiance
+q[3901] = "Demostraste que tienes potencial. Ahora veamos qué tal te va bajo presión, contra los esqueletos armadóseos." -- Rattling the Rattlecages
+q[356] = "Los defensores de El Baluarte están siempre alerta, pero a veces la Plaga consigue pasar." -- Rear Guard Patrol
+q[99156] = "Un nuevo informe: una abominación descontrolada anda suelta por ahí." -- Rear Guard Patrol
+q[96898] = "No hace mucho, Naxxramas cayó sobre esta ciudad para acabar con los Renegados." -- Remnants of War
+q[366] = "Él, Gunther y Thule Corvozarpa eran amigos y estudiaban juntos. Ahora Thule sirve a la Plaga." -- Return the Book
+q[360] = "Vuelve con el magistrado Sevren con la información, y date prisa." -- Return to the Magistrate
+q[363] = "Ya era hora de que despertaras. Estaban a punto de echarte al fuego con los demás." -- Rude Awakening
+q[3902] = "¿Quieres ser útil? Hacen falta suministros nuevos, y hay que buscarlos por el suelo." -- Scavenging Deathknell
+q[99144] = "Que la Luz te bendiga por encontrarla. Llevaba un mensaje del Castillo Bandarion a Rémol." -- Seeking Refuge
+q[355] = "Le entregaste los restos de los Agamand y su venganza. Pero los molinos siguen siendo una amenaza." -- Speak with Sevren
+q[86784] = "Su socia Eleanor Shackleton sobrevive a la naturaleza, al clima y a los monstruos." -- Sticks and Bones
+q[99208] = "Es hora de dominar la montura de un auténtico Renegado: el corcel de guerra esquelético." -- Swift as the Wind
+q[95314] = "Antes de la Plaga, Sombravalle era conocido por su Whispering Elixir." -- That Shadowvale Green Elixir
+q[96895] = "Acaban de pasar dos emisarios del Alba Argenta. No le molestan, pero aun así." -- The Argent Emissary
+q[375] = "Qué frío hace ahora. La peste le recorre las venas como una serpiente de hielo." -- The Chill of Death
+q[96897] = "La Plaga es una lacra, y sus sirvientes vivos son los peores." -- The Cult of the Damned
+q[376] = "Atiende a los heridos, hace armaduras y ayuda al sacerdote de las Sombras Sarvis." -- The Damned
+q[408] = "El punto más fuerte de la Plaga en los molinos es la Cripta de la Familia Agamand." -- The Family Crypt
+q[362] = "Devlin Agamand era el hijo menor, y en vida los dos hermanos no podían ser más distintos." -- The Haunted Mills
+q[93030] = "Antes era un caballero de la Luz, como tú. Luego murió. Eso ya lo tienen en común." -- The Knight of Mourning
+q[426] = "La Plaga quiere una base en los Molinos de Agamand. Si la consigue, vendrán más ataques." -- The Mills Overrun
+q[364] = "Los Renegados están en guerra con el ejército de muertos sin mente del rey Exánime." -- The Mindless Ones
+q[99153] = "Las noticias vuelan. Se enteró de lo de los cultistas con los que acabaste." -- The One That Got Away
+q[405] = "Bethor Duroyelo, un poderoso mago de Entrañas, quiere que le envíen a un agente." -- The Prodigal Lich
+q[411] = "Lleva esta gema abisal a su viejo amigo Bethor. Tiene mucho que contarle." -- The Prodigal Lich Returns
+q[382] = "Un mensajero de la Cruzada Escarlata salió del Monasterio. Hay que detenerlo." -- The Red Messenger
+q[381] = "Hay avances en la mina, gracias a ti. Ahora, la Cruzada Escarlata." -- The Scarlet Crusade
+q[99142] = "¿Vas hacia el este, a la granja de los Balnir? Hay más que hacer. Cuesta encontrar buena ayuda." -- Tomb Weed
+q[383] = "Lleva esto al ejecutor Zygand, en Rémol. Con esto se encargarán de la Cruzada." -- Vital Intelligence
+q[398] = "Se busca: ¡Ojo de gusano! Una bestia asquerosa incluso para ser un gnoll, condenada a muerte." -- WANTED: Maggot Eye
+q[5847] = "Un regalo de agradecimiento por la Edición de Coleccionista: un pequeño compañero para el camino." -- Welcome!
+q[95328] = "Aunque sabes que no deberías, recoges los restos que todavía se retuercen. Puede que alguien en Entrañas los quiera." -- Whispering Horror Residue
+
+local a = {}
+zones[1497].quests = a
+
+a[4294] = "El Cráter de Un'Goro es un lugar magnífico: exuberante, vibrante, lleno de vida extraña. Y de mocos." -- ... and a Batch of Ooze
+a[4293] = "Frondavil está muy al norte de Los Baldíos. Allí, las babosas se juntan alrededor de las pozas envenenadas." -- A Sample of Slime...
+a[3784] = "El Círculo Cenarion de Cima del Trueno está muy interesado en algo con lo que podrías ayudar." -- Assisting Arch Druid Runetotem
+a[232] = "La Sociedad Real de Boticarios te necesita. Escucha bien y los dos salen ganando." -- Errand for Apothecary Zinge
+a[238] = "El equipo está listo. La boticaria Zinge lo querrá enseguida." -- Errand for Apothecary Zinge
+a[2995] = "La Avanzada Quel'Danil es desde donde los elfos nobles de las Tierras del Interior envían sus mensajes." -- Lines of Communication
+a[4642] = "Aquí está el moco creado con las muestras de Frondavil. Llévalo a Un'Goro." -- Melding of Influences
+a[97891] = "¡Rápido! ¡Lleva esta poción al otro lado del canal de baba, al doctor Martin Felben!" -- Prompt Potion Runner
+a[864] = "La fuente de energía está fuera sin daños y los datos están a salvo. Buen viaje." -- Return to Apothecary Zinge
+a[1358] = "Un colega en Kalimdor estudia lo que los venenos de Lordaeron les hacen a las bestias de Kalimdor." -- Sample for Helbrim
+a[3568] = "¿Ves a esa tauren con mala cara que tiene detrás? Hace poco estuvo en Azshara." -- Seeping Corruption
+a[3569] = "Dale esto a Thersa. Puede que la cure, puede que no. Solo hay una forma de saberlo." -- Seeping Corruption
+a[5961] = "Le complace ver que quienes vienen curtidos en batalla se unen a la causa." -- The Champion of the Banshee Queen
+a[495] = "Enviaron a Mug'Thol y a sus ogros a Alterac a buscar la Corona de la Voluntad para Sylvanas." -- The Crown of Will
+a[5049] = "La persona que buscas, la que debe recibir el paquete, es Jeremiah." -- The Jeremiah Blues
+a[357] = "En la isla del Lago Aguasclaras vive un exánime. Tiene voluntad propia, pero cree que todos los demás no-muertos son esclavos de la Plaga y ataca a quien se acerque." -- The Lich's Identity
+a[1004] = "El Círculo Cenarion busca ayuda para explorar la nueva frontera." -- The New Frontier
+a[736] = "¿Necesitas el Compendio de Yagyin? ¿Vas a formar otro grupo? Claro que te ayudará." -- The Star, the Hand and the Heart
+a[97985] = "Fascinantes, ¿verdad? Es la primera vez que ve los secretos para crear una abominación." -- Thundering Hearts
+a[1164] = "Kenata sigue viva, con su familia sana y feliz, mientras él sufre." -- To Steal From Thieves
+a[97290] = "Tú... abominación... por qué iba a... ayudarte... vete..." -- Unending Torment
+a[1359] = "Los corazones de lobo tienen una toxicidad nunca vista. Interesante." -- Zinge's Delivery
+
+local b = {}
+zones[16611].quests = b
+
+b[92401] = "Su marido Edward no volvió de su visita semanal al cementerio de las ruinas." -- A Frightened Request
+b[95250] = "¿No ves que hay una guerra que ganar? Su amo ya se lanzó al ataque." -- Abominable Creatures
+b[95195] = "Una vieja insignia de la Alianza de un soldado de Lordaeron. Las ruinas deben de estar llenas." -- Bloodied Insignia
+b[95189] = "Un blasón gastado de Lordaeron. Quedan tan pocas reliquias que alguien en Ventormenta lo querrá." -- Crest of Lordaeron
+b[95204] = "Un blasón gastado de Lordaeron. Quedan tan pocas reliquias que alguien en Entrañas lo querrá." -- Crest of Lordaeron
+b[92421] = "Un paladín Renegado cumple la voluntad de la Dama Oscura y además cuida de su pueblo." -- Light's Justice
+b[92415] = "Un fajo de cartas rotas y manchadas que sobrevivió al cementerio." -- Remember That I Love You
+b[95216] = "¡Te damos la bienvenida a El Apothecarium, el órgano más vital de Entrañas!" -- The New Plague
+b[92422] = "Una niebla impía cubre el Mirador de Lordamere." -- The Wrath of Rath'mael
+b[97288] = "Cuando la criatura cae, se le desprende la cabeza. Se la han vuelto a coser varias veces." -- Unending Torment
+b[97289] = "Hacen cabezas de abominación todo el tiempo, pero esta era de un gran mariscal de la Alianza." -- Unending Torment
+b[97291] = "La cabeza vuelve a estar en su sitio. Ahora hay que someterla a la voluntad de la Dama Oscura." -- Unending Torment
+b[97292] = "Un suero encantador que a su nuevo invitado le resultará muy... estimulante." -- Unending Torment

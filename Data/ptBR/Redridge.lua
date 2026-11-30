@@ -1,0 +1,63 @@
+local _, ns = ...
+local zones = ns.Zones("ptBR")
+
+zones[44] = { places = {
+    [44] = "Vila Plácida vive cercada. Os orcs Rocha Negra desceram das Estepes Ardentes pelo norte, os gnolls tomaram as colinas, e Ventobravo não manda os reforços que a cidade pede.", -- Redridge Mountains
+    [69] = "A cidade está sitiada e a ponte, destruída pelos orcs, ainda está sendo refeita. O Magistrado Salomão já pediu socorro a todo mundo que podia.", -- Lakeshire
+    [68] = "O lago é famoso pelo peixe-lua malhado, um peixe que sempre tem quem compre. Os murlocs andam pescando tanto que as docas têm medo de ficar sem.", -- Lake Everstill
+    [2099] = "Os orcs Rocha Negra tomaram a fortaleza, e é daqui que saem os ataques a Vila Plácida.", -- Stonewatch Keep
+    [70] = 2099, -- Stonewatch
+    [96] = "Aqui mora o Morganth, um mago que usa o arcano pra espalhar medo em Vila Plácida.", -- Tower of Ilgalar
+    [1000] = "O vale no leste das montanhas é território dos gnolls Umbrapele, que obedecem a um mago.", -- Galardell Valley
+    [97] = "A serraria mandava a madeira pra reconstruir a ponte de Vila Plácida. Parou porque foi tomada por tarântulas.", -- Alther's Mill
+    [996] = "Acampamento dos Rocha Negra ao norte de Vila Plácida, perto da estrada pras Estepes Ardentes. Aqui ficam os campeões, que lideram cada unidade do clã.", -- Render's Camp
+    [997] = "Um bolsão de orcs no sudeste de Cristarrubra, longe do resto do clã. Dizem que trabalham junto com os Rocha Negra da Bastilha Mirante de Pedra.", -- Render's Valley
+    [1001] = "A estrada do sul leva à Floresta do Crepúsculo e a Elwynn. Os guardas ainda patrulham, mas os gnolls já acampam ao longo dela.", -- Lakeridge Highway
+    [1002] = "O cruzamento na entrada de Cristarrubra. A Autoridade Comercial de Azeroth montou aqui um posto de comércio.", -- Three Corners
+} }
+
+local q = {}
+zones[44].quests = q
+
+q[124] = "Como se os orcs não bastassem, o Vervo Obom tem gnolls rondando o morro atrás do estábulo e levando os cavalos que se afastam." -- A Baying of Gnolls
+q[129] = "A Darcy preparou o almoço do Guarda Florestan, mas ele está em patrulha na estrada pra Floresta do Crepúsculo e ela não se arrisca fora da cidade. Quem levar ganha um almoço também." -- A Free Lunch
+q[94] = "O mago Teócrito tem um rival, o Morganth, que mora na Torre de Ilgalar. Ele criou um jeito de espiar o inimigo de longe e precisa que alguém leve o glifo até lá." -- A Watchful Eye
+q[98386] = "Orcs, gnolls, murlocs: tudo atrasa a ponte do encarregado Oslow. Agora a serraria que manda a madeira foi tomada por tarântulas." -- Alther's Mill
+q[34] = "Um javali que o Oficial Marris apelidou de Ronquifuça pisoteou de novo o jardim da Martie. Narciso, agora, só na próxima estação." -- An Unwelcome Guest
+q[246] = "Vila Plácida não tem homens sobrando, mas alguém precisa ir ver os gnolls acampados ao longo da estrada do sul e dizer quantos são." -- Assessing the Threat
+q[98387] = "Não se faz guerra sem armas. Os Rocha Negra avançaram, mas os acampamentos abaixo da Bastilha Mirante de Pedra guardam o armamento e os suprimentos deles." -- Blackrock Blockade
+q[128] = "Os Rocha Negra invadiram terras do rei de Ventobravo. Os líderes de cada unidade do clã são chamados de campeões, e o magistrado quer todos mortos." -- Blackrock Bounty
+q[20] = "Os orcs Rocha Negra vieram das Estepes Ardentes e tomaram a Bastilha Mirante de Pedra. De lá atacam o norte de Vila Plácida e mantêm os moradores presos na cidade, feito gado." -- Blackrock Menace
+q[131] = "A Martie escolheu narcisos, a flor preferida dela. O buquê é do Guarda Florestan pra Darcy." -- Delivering Daffodils
+q[116] = "A invasão dos orcs atrasou a entrega de bebida e a taverna de Vila Plácida está quase seca. O barman quer uma de cada canto: Ventobravo, Vila Sombria, Vila d'Ouro e Cerro Oeste." -- Dry Times
+q[244] = "Um guarda que patrulha a estrada viu acampamentos de gnolls ao norte e a leste. Vila Plácida precisa saber que eles estão se juntando." -- Encroaching Gnolls
+q[3741] = "A Hilária perdeu o colar pescando com a amiga, e ele deve ter caído no lago. Os pais não deixam as crianças nadarem lá porque tem coisa feia debaixo d'água." -- Hilary's Necklace
+q[126] = "Os gnolls continuam caçando nas colinas acima de Vila Plácida, e um uivo é mais alto que os outros: o do Berrante, o líder. Sem ele a matilha se espalha." -- Howling in the Hills
+q[248] = "O Teócrito percebeu que o Morganth está em conflito com os orcs da Bastilha Mirante de Pedra e quer saber por quê. Pra isso precisa de outro glifo, escondido numa torre ao lado da fortaleza." -- Looking Further
+q[145] = "O Magistrado Salomão escreveu ao prefeito de Vila Sombria pedindo a Vigília Noturna, a guarda treinada de lá, pra ajudar a defender Vila Plácida." -- Messenger to Darkshire
+q[146] = "O Lorde Ebanez acha que o Salomão enlouqueceu. A Vigília Noturna só existe porque Ventobravo abandonou Vila Sombria, e sem ela a cidade cai antes de os guardas saírem da floresta." -- Messenger to Darkshire
+q[120] = "Vila Plácida está sob cerco constante e sem reforços vai cair. O Magistrado Salomão manda um relatório urgente ao General Marcus Jonas, em Ventobravo." -- Messenger to Stormwind
+q[121] = "O general ainda espera a resposta do rei. Por enquanto só tem uma carta pra você levar de volta ao magistrado." -- Messenger to Stormwind
+q[143] = "O exército de Ventobravo já devia ter chegado e ninguém sabe por que não veio. O Salomão ouviu falar da milícia do Cerro Oeste e vai pedir ajuda ao Miguel Mantoforte." -- Messenger to Westfall
+q[144] = "O Miguel lê o pedido com pesar: quem conhece a guerra do Cerro Oeste não esperaria ajuda da milícia. Ela só existe porque Ventobravo abandonou a região também." -- Messenger to Westfall
+q[219] = "O cabo Keeshan é o que sobrou de um regimento massacrado pelos orcs. Levou uma pancada na cabeça, acordou preso numa caverna e está ferido demais pra voltar sozinho." -- Missing In Action
+q[249] = "O Teócrito descobriu o plano: o Morganth procura a Foice de Eluna, e talvez já tenha achado. Se for verdade, o reino inteiro vai sentir. Não dá mais pra só observar." -- Morganth
+q[150] = "Grupos cada vez maiores de murlocs se instalaram nas margens do Lago Plácido e pescam sem parar. Do jeito que vai, acabam com os peixes do lago." -- Murloc Poachers
+q[92] = "A mestre-cuca Breanna alimentou a brigada inteira de Ventobravo no último ataque dos orcs e ficou com a despensa vazia. Com os ingredientes ela faz o gulache." -- Redridge Goulash
+q[119] = "O ferreiro de Vila d'Ouro topou mandar as 50 ferraduras. Vai um bilhete preso ao caixote, e ele faz questão que o Vervo leia." -- Return to Verner
+q[127] = "O Lago Plácido é famoso pelo peixe-lua malhado, e sempre tem quem compre. Quem não sabe pescar pode tirar dos murlocs." -- Selling Fish
+q[115] = "Os Rocha Negra trouxeram feiticeiros das sombras, e com eles os orbes da meia-noite, objetos de poder demoníaco que já custaram caro aos defensores de Cristarrubra." -- Shadow Magic
+q[98247] = "Um rótulo rasgado no caixote diz que ele é da Autoridade Comercial de Azeroth e deve voltar ao posto deles em Três Caminhos, em Cristarrubra. O entregador é pago pela viagem." -- Shipping Label
+q[98407] = "Os gnolls estão acampando cada vez mais perto dos humanos. Eles respeitam força acima de tudo, então a ideia é derrubar os piores e levar as coleiras como troféu." -- Show of Force
+q[95816] = "Um formulário da Autoridade Comercial de Azeroth que dá ao artesão o direito de espalhar placas anunciando a profissão por Azeroth." -- Sign Me Up!
+q[91] = "Um mago chamado Morganth se instalou no leste de Cristarrubra e controla o clã de gnolls Umbrapele. Pela lei de Vila Plácida, ajudar um inimigo do reino dá pena de morte." -- Solomon's Law
+q[19] = "Batedores e renegados Rocha Negra armam emboscadas no caminho entre Vila Plácida e a Bastilha Mirante de Pedra. Quem lidera os batedores é um orc chamado Tharil'zun." -- Tharil'zun
+q[89] = "Na última invasão dos orcs a cidade derreteu o ferro que tinha pra fazer bala, espada e armadura. A remessa nova foi roubada pelos gnolls, e a ponte ficou sem material." -- The Everstill Bridge
+q[125] = "As ferramentas do Oslow vinham de Vila d'Ouro de carroça, mas a ponte foi explodida. Puseram num barco, e os orcs acertaram o barco com uma catapulta. A caixa está no fundo do lago." -- The Lost Tools
+q[118] = "O Vervo gastou tanto ferro equipando os guardas de Ventobravo que não sobrou pra ferrar os cavalos do estábulo. Ele pede ferraduras ao ferreiro de Vila d'Ouro." -- The Price of Shoes
+q[178] = "Uma voz sai do pingente: é o mago Teócrito, de Elwynn. Os gnolls Umbrapele usam esses pingentes pra falar com o mestre deles, e ele aprendeu a usar o mesmo canal." -- Theocritus' Retrieval
+q[122] = "O Vervo vai pagar as ferraduras de Vila d'Ouro com escamas de filhote de dragão negro. Eles costumam voar ao sul de Vila Plácida." -- Underbelly Scales
+q[130] = "O Guarda Florestan quer mandar flores pra Darcy, mas em segredo: a herbalista não pode saber de quem são nem pra quem vão." -- Visit the Herbalist
+q[169] = "O Gath'Ilzogg comandou a tomada da Bastilha Mirante de Pedra e os ataques a Vila Plácida. Está entocado na fortaleza planejando os próximos, e o magistrado paga pela cabeça dele." -- WANTED: Gath'Ilzogg
+q[95999] = "O incinerador Gar'im lidera um grupo de orcs no Vale dos Laceradores e parece trabalhar com os Rocha Negra da Bastilha Mirante de Pedra. Ele e os feiticeiros dele são perigosos." -- WANTED: Incinerator Gar'im
+q[180] = "O Tenente Mordente lidera os gnolls Umbrapele a mando do Morganth. O magistrado quer ele morto, e a pata como prova." -- WANTED: Lieutenant Fangore

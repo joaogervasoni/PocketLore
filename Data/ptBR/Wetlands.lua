@@ -1,0 +1,115 @@
+local _, ns = ...
+local zones = ns.Zones("ptBR")
+
+zones[11] = { places = {
+    [11] = "Um pântano entre Khaz Modan e Lordaeron. Os anões perderam a ponte e Dun Modr pros Ferro Negro, e os orcs Presa do Dragão voltaram a se mexer nas montanhas.", -- Wetlands
+    [150] = "O porto e a fortaleza dos anões no Pantanal. A antiga Horda construiu aqui a frota que invadiu Eira dos Montes, e o lugar leva hoje o nome do Rei Terenas Menethil.", -- Menethil Harbor
+    [2103] = "No salão de guerra da fortaleza o Capitão Punhoforte organiza a defesa contra os Presa do Dragão.", -- Menethil Keep
+    [2104] = "A taverna do porto. Marinheiro, contrabandista e espião, todo mundo passa por aqui.", -- Deepwater Tavern
+    [836] = "A passagem entre Loch Modan e o Pantanal. Os Presa do Dragão se instalaram nela pra cortar o caminho por terra até o Porto de Menethil.", -- Dun Algaz
+    [205] = "A cidade anã caiu nas mãos dos Ferro Negro logo depois do ataque à Ponte Thandol. A maior parte do regimento morreu.", -- Dun Modr
+    [881] = "A grande ponte anã pro Planalto Arathi. Os Ferro Negro explodiram o vão oeste, e muitos soldados morreram defendendo a travessia.", -- Thandol Span
+    [118] = "Os anões escavavam artefatos raros quando acharam ossos enormes. Os raptores invadiram o lugar logo depois e mataram muita gente.", -- Whelgar's Excavation Site
+    [1037] = "A fortaleza que os Martelo Feroz ergueram depois da Guerra dos Três Martelos. Os Presa do Dragão a tomaram e prenderam ali os dragões vermelhos.", -- Grim Batol
+    [1036] = "O acampamento onde os Presa do Dragão se reagrupam. De lá o chefe Nek'rosh planeja cercar Menethil.", -- Angerfang Encampment
+    [1038] = "Os portões da velha fortaleza, hoje guardados pelos Presa do Dragão. Um dos grandes golens antigos fica por aqui.", -- Dragonmaw Gates
+    [1039] = "Os navios afundados da Terceira Frota de Kul Tiraz, queimados por dragões vermelhos montados por orcs. Dizem que a tripulação ainda anda neles.", -- The Lost Fleet
+    [309] = "A tumba de um anão importante, que um velho visita toda semana. Andou cheia de gosmas.", -- Ironbeard's Tomb
+    [1020] = "Charco dos gnolls Pelemusgo. Eles cresceram em número, pisoteiam o brejo e cortam árvore demais pra fazer fogo.", -- Mosshide Fen
+    [1016] = "Os Ferro Negro têm acampamentos neste morro, cheios de pólvora roubada dos anões.", -- Direforge Hill
+    [1017] = "O território dos raptores Rasgaqueixo. Eles ficaram com medo do próprio líder, que enlouqueceu.", -- Raptor Ridge
+    [1022] = "Os murlocs saíram do fundo do mar e ergueram vilas na costa. Atacam pescadores e mercadores.", -- Bluegill Marsh
+} }
+
+zones[16732] = { places = {
+    [16732] = "Uma área nunca pisada por anão, nas montanhas do Pantanal. Uma equipe de escavação de Loch Modan entrou atrás de ruínas antigas, e nem todos voltaram.", -- Excavation Site: Wetlands
+    [16878] = "Um matagal de gramíneas altíssimas, diferentes de tudo. Dizem que é um capim primordial perdido.", -- Stalker's Thicket
+    [16879] = "Aqui fica um grande construto dos titãs, ligado às inscrições da Pedra de Goaz.", -- Site of the Guardian
+} }
+
+local q = {}
+zones[11].quests = q
+
+q[304] = "Muitos soldados morreram em Dun Modr, entre eles o irmão do anão que te pede ajuda. Quem lidera os Ferro Negro do Pantanal é um bruxo covarde, o Balgaras, o Asqueroso." -- A Grim Task
+q[98459] = "O Bartô Aquamare se diz capitão do Maiden's Virtue, mas o navio não passa de uma pedra em Tanaris. Ele é um ator que ganhou o barco no pôquer." -- A Lack of Virtue
+q[98282] = "Algumas receitas pedem ingredientes de lugares muito perigosos. Neste pântano parece que tudo é venenoso, e o alquimista precisa fazer mais antídoto antes de seguir." -- Alchemical Hazards
+q[471] = "O aprendiz do curtidor foi tirar pele dos crocoliscos gigantes e não voltou. Acharam ele num estado feio. A parteira acha que ele escapa, mas as peles continuam faltando." -- Apprentice's Duties
+q[275] = "Alguma coisa apodrece no Pantanal. Os rastejantes do pântano se levantaram, feito bolhas de febre na terra, e precisam voltar pro brejo pra ela passar." -- Blisters on the Land
+q[98208] = "O Águia-pesqueira afundou aqui junto com a Terceira Frota. Na carga havia a Nord'el, a Flor dos Céus, sagrada pros elfos, e uma elfa veio de Teldrassil buscá-la." -- Bloom of the Heavens
+q[98209] = "A elfa ainda está cansada da viagem e da fuga dos murlocs. Pede que a flor siga pro Ancião Trovejius Tecevento, em Auberdine." -- Bloom of the Heavens
+q[88756] = "Os Ferro Negro roubaram barris de explosivo da obra dos anões e levaram pros acampamentos no Monte Umbraforja. Ninguém quer ver o que eles fazem com pólvora." -- Bring Back a Bang
+q[98283] = "Os raptores Rasgaqueixo mantinham o mato sob controle. Agora vivem com medo do líder, chamado só pelo estrago que deixa, que parece ter enlouquecido com a doença da terra." -- Carnage
+q[279] = "Os murlocs estão subindo do fundo do mar e erguendo vilas na costa. Um deles, o Comilão, ataca mercadores na estrada e volta correndo pras cabanas." -- Claws from the Deep
+q[293] = "A maldição do Olho de Paleth não sai. Os Olhos foram feitos por sacerdotes humanos, e quem pode ajudar é o Arcebispo Benedictus, na catedral de Ventobravo." -- Cleansing the Eye
+q[98240] = "O pedido de escamas de dragonete já chegou: um tal de Alvinho Penagentil mandou o grifo dele à cidade com uma carta." -- Crimson Crate Delivery
+q[98072] = "Crocolisco dá dinheiro certo, mas escama de dragonete vale muito mais. Ele chama os filhotes de 'crocodilos do céu'." -- Crocs of the Sky
+q[469] = "Quem vai pra Menethil pode levar um fardo de peles de crocolisco. É um bom lugar pra comprar coisas e tomar uma cerveja." -- Daily Delivery
+q[98291] = "O Alvinho quer voltar a Grim Batol e retomá-la pros Martelo Feroz, ou pelo menos descobrir alguma coisa. Antes disso, os Presa do Dragão que marcham pelas montanhas precisam cair." -- Death to the Dragonmaw
+q[474] = "As catapultas queimaram. Falta o chefe Nek'rosh." -- Defeat Nek'rosh
+q[470] = "Na visita semanal à Tumba dos Barbaférreos o velho foi atacado por gosmas e jogou a bolsa numa delas. A gosma engoliu a bolsa." -- Digging Through the Ooze
+q[472] = "Dun Modr caiu pros Ferro Negro. O regimento foi atacado antes de se reagrupar depois da emboscada na ponte, e quase todos morreram." -- Fall of Dun Modr
+q[1132] = "A Fiora Longorelhas vive de contar às pessoas sobre Kalimdor, a terra das oportunidades do outro lado do mar." -- Fiora Longears
+q[277] = "Os Pelemusgo cortam as árvores do Pantanal pra fazer fogo e se aquecer. O druida não aguenta mais ver isso e quer tirar deles as pederneiras." -- Fire Taboo
+q[98293] = "Os Presa do Dragão estão estocando todo tipo de arma. Melhor tirar deles antes que armem mais soldados." -- Forced Disarmament
+q[98221] = "Na Segunda Guerra os Presa do Dragão construíram aqui uma frota pra tomar Eira dos Montes e quase conseguiram. Foram desbaratados pelos dragões vermelhos, mas o acampamento deles voltou a se agitar." -- From the Ashes
+q[98310] = "Golens maiores pelo Pantanal têm inscrições com os nomes que faltam na Pedra de Goaz: Ados, Modr, Golm e Neru." -- Gleaning Our Future
+q[305] = "A esposa do Tarrel, Marina, escrevia toda semana da escavação de Whelgar. Faz duas semanas que não chega carta." -- In Search of the Excavation Team
+q[306] = "A escavação achou ossos enormes, e logo depois os raptores invadiram. Muitos morreram, e quem sobrou está preso em cima do morro." -- In Search of the Excavation Team
+q[1302] = "O James foi com a Grã-senhora Proudmore pro outro lado do mar e montou uma estalagem por lá. Faz tempo que o irmão não tem notícia." -- James Hyal
+q[290] = "Pra quebrar a maldição da tripulação é preciso recuperar a coisa guardada no cofre do navio, o Intrépido. O Capitão Halyndor ainda anda nele." -- Lifting the Curse
+q[647] = "O anão bebeu tanta pinga que apagou no turno de vigia, e prometeu pagar uma dívida a um cervejeiro da Costa Sul. Já está atrasado." -- MacKreel's Moonshine
+q[465] = "Os Presa do Dragão estão mais perto de atacar do que se pensava. O Nek'rosh construiu catapultas pra cercar Menethil, e com Dun Algaz em guerra não chega reforço." -- Nek'rosh's Gambit
+q[98223] = "O livro foi queimado, talvez pelo fogo dos dragões que destruiu o clã. O pouco que se lê fala dos rituais com a Alma Demoníaca, que os Presa do Dragão usavam pra controlar os dragões." -- Old Habits
+q[294] = "Os ossos atraíram os raptores, que mataram os companheiros do Ormer e prenderam ele, a Marina e o prospector no alto do morro." -- Ormer's Revenge
+q[295] = "Hora de fazer os raptores se arrependerem da sede de sangue. Lá embaixo estão os maiores deles." -- Ormer's Revenge
+q[296] = "Um dos raptores era maior e mais ameaçador que os outros: o Sarilodonte. O Ormer aposta que foi ele quem trouxe o bando." -- Ormer's Revenge
+q[634] = "Os anões esperam reforços de Altaforja. Enquanto isso, a Aliança tem um acampamento na Ponta do Refúgio, no Planalto Arathi, que talvez possa mandar soldados." -- Plea to the Alliance
+q[98245] = "O Alvinho odeia os Ferro Negro, os Presa do Dragão e os dragões que eles montavam. As escamas de dragonete protegem contra fogo, mas trançar umas nas outras dá trabalho." -- Razormaw Needling
+q[281] = "Os murlocs atacaram o navio mercante Princesa Cega e jogaram parte da carga no mar, inclusive uma estatueta valiosa do Rei Terenas Menethil." -- Reclaiming Goods
+q[473] = "Os Presa do Dragão mostram força em mais lugares que Dun Algaz. O Capitão Punhoforte quer falar com quem estiver disposto a ajudar." -- Report to Captain Stoutfist
+q[468] = "O Montanhista Rochapeixe procura voluntários pra atravessar Dun Algaz até o Pantanal." -- Report to Mountaineer Rockgar
+q[286] = "No barril, embalada em palha, está uma figura de prata de um jovem paladino de cabelo comprido com o martelo erguido. É a estatueta de Menethil." -- Return the Statuette
+q[98189] = "A estatueta ia ser entregue no Porto de Menethil quando o navio foi atacado. Estava tão perto. Quem assina o recebimento é o Capitão Punhoforte." -- Return the Statuette
+q[285] = "Estas cabanas não têm nada. Mas a próxima pista vai dar certo: uma das cabanas ao norte deve ter a estatueta." -- Search More Hovels
+q[87491] = "Os Ferro Negro prenderam um elemental de fogo ao lado da fogueira deles. Se ele for solto, promete queimar tudo: a pólvora, a fortaleza, os pavios." -- Spark of Freedom
+q[98197] = "A antiga Horda construiu este porto pra invadir Eira dos Montes por mar, com recursos roubados de Khaz Modan. Muito disso ainda está no porto desde que o Almirante Proudmore os expulsou." -- Spoils of War
+q[98297] = "A armadura do grifo funciona. A má notícia é que um grupo de Presa do Dragão está escravizando um dragonete vermelho, e o Alvinho não vai deixar acontecer de novo." -- Stopping the Cycle
+q[943] = "O fóssil original está com o Prospector Whelgar. A Pedra de Relu deveria destravar o mistério dele, mas foi engolida por um dos raptores no caminho." -- The Absent Minded Prospector
+q[455] = "Os Presa do Dragão se expandiram até Dun Algaz. Se ficarem, Loch Modan perde o caminho por terra pro Porto de Menethil, o porto dos anões." -- The Algaz Gauntlet
+q[289] = "O Simonez é o único sobrevivente da Terceira Frota de Kul Tiraz. Mas não é o único que ainda anda: num dos navios havia um tesouro terrível e escondido." -- The Cursed Crew
+q[303] = "Enquanto os soldados anões morrem longe pela Aliança, a própria terra deles cai nas mãos dos Ferro Negro. A ponte foi destruída e Dun Modr caiu logo depois." -- The Dark Iron War
+q[292] = "No baú há uma esfera escura que pulsa com uma luz estranha. É o tesouro de que o Simonez falou: um Olho de Paleth amaldiçoado." -- The Eye of Paleth
+q[463] = "O Verdião é uma fera do pântano, a leste da bifurcação pra Dun Modr, no meio dos crocoliscos. Quem procura por ele deve ser louco." -- The Greenwarden
+q[284] = "Nada da estatueta nestas cabanas. Talvez nas duas ao norte e nordeste." -- The Search Continues
+q[631] = "Uma explosão enorme sacudiu os morros, e bons soldados morreram defendendo a Ponte Thandol. O velho Ferratranca foi mandado espiar o leste." -- The Thandol Span
+q[632] = "O velho Ferratranca caiu numa emboscada dos Ferro Negro. Na mão fechada dele tem um pergaminho." -- The Thandol Span
+q[633] = "O pergaminho mostra que o Kam Fundafúria, cérebro do ataque, guardou explosivos do outro lado da ponte, no Planalto Arathi." -- The Thandol Span
+q[288] = "A Terceira Frota de Kul Tiraz foi atacada por dragões vermelhos montados por orcs e afundou nesta costa. O imediato do Senhora das Ondas é o único sobrevivente." -- The Third Fleet
+q[98230] = "Depois da Guerra dos Três Martelos, os Martelo Feroz fundaram Grim Batol, com grifos voando por todo lado. Não durou muito." -- This Land Was Their Land
+q[276] = "Os gnolls Pelemusgo viveram em paz no Pantanal por muitos anos. Agora são muitos, pisoteiam o brejo e cortam madeira demais. Estão fora de equilíbrio com a terra." -- Tramping Paws
+q[98246] = "O grifo do Alvinho precisa de barriga cheia antes do voo, e ovo de raptor Rasgaqueixo tem gema do tamanho da cabeça de um gnomo." -- Trying Times
+q[299] = "Antes da invasão o prospector desenterrou uma tábua, a Pedra de Goaz. O texto fala de um 'plano divino' e de uma 'profecia condenada', e se interrompe em quatro pontos." -- Uncovering the Past
+q[98216] = "Deuses Antigos? Isso não é nada bom. Um novo trecho da pedra fala de algum tipo de guardião, ligado a ela." -- Understanding Our Present
+q[98461] = "A Hollee estudou com o Tarrel, que era fera em escavação, e os dois se separaram depois da formatura. Ela quer saber se ele está bem e mandar um bilhete. Ele está no Pantanal, com a esposa." -- Unrequited Love
+q[464] = "Os Presa do Dragão quase acabaram no fim da Segunda Guerra, quando perderam o controle dos dragões. Os poucos que sobraram fugiram pras montanhas, e agora estão ganhando força." -- War Banners
+q[484] = "As peles curtidas do Iago Halberque são vendidas pro mundo todo. Faltam as mais macias, de filhote de crocolisco." -- Young Crocolisk Skins
+q[97171] = "Os cavalos daqui descendem da linhagem de Lordaeron cruzada com os da região. São treinados pra não se assustar nem no perigo." -- Your First Horse
+q[98166] = "Os cavalos daqui descendem da linhagem de Lordaeron cruzada com os da região. São treinados pra não se assustar nem no perigo." -- Your First Horse
+
+local x = {}
+zones[16732].quests = x
+
+x[95697] = "Uma taverna de Orgrimmar quer servir carne de raptor pra atrair clientes. Mas o cozinheiro quer algo à altura da capital, não o gosto da aldeia." -- Changing Tastes
+x[95663] = "Os Presa do Dragão são famosos por magias fortes o bastante pra fazer dragões servirem, e corre o boato de que preparam uma demonstração disso no Pantanal." -- Dragonmaw Rumors
+x[98823] = "O objeto parece bem mais que uma escultura. Quem entende de ruínas soterradas e terras esquecidas é a Harmonia Telúrica." -- Earthen Echo
+x[95664] = "O fragmento espalha a luz como um prisma vivo. Ninguém sabe o que é, mas o poder parece antigo. Quem entende disso está no Platô dos Anciãos, no Penhasco do Trovão." -- Elder Knowledge
+x[95795] = "O anão está morto no charco. O irmão dele, em Vila Plácida, merece ouvir de alguém o que aconteceu." -- Fallen in the Fen
+x[95809] = "O marido da alquimista trança um coração de junco pra mandar pra ela. Com o caminho aberto, ele junta as ervas e volta pra casa." -- Heartwoven
+x[98815] = "As terras altas guardam ruínas que uma expedição está explorando, e bichos próprios lá dentro. O caçador quer as peles." -- Highland Hides
+x[95646] = "Uma corrupção escorre pela garganta da montanha. As criaturas de água doce, sem o sal do mar, têm pouca força contra ela." -- Horrors in the Highland
+x[95810] = "O pedaço do autômato de pedra tem uma textura que você nunca tocou. Isso é mais aparelho do que entulho, e o Prospector Whelgar vai querer ver." -- Lost Relic Carry
+x[95647] = "O Ardin escala qualquer pico atrás de ervas pra alquimia da esposa. Uma equipe de escavação passou falando de gramíneas gigantes, e ele foi ver." -- Lost in the Thicket Things
+x[95682] = "O que sobrou do clã que domava dragões acha que encontrou um jeito de voltar ao poder. Os Sicários querem entrar sem serem vistos." -- Open the Maw
+x[98824] = "Com inscrições parecidas com as dos titãs, o lugar desse prisma é o Salão dos Exploradores de Altaforja." -- Prehistoric Prism
+x[95737] = "Uma alquimista do Pantanal escreveu sobre um capim primordial que a equipe do marido estava desenterrando. Depois as cartas pararam." -- Seeking Caitlin
+x[95772] = "O irmão do anão foi com uma equipe de Loch Modan escavar morros onde nenhum anão pisou. Ele sempre escreve depois que parte, e desta vez não escreveu." -- Songblade Search

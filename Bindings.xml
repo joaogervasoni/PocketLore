@@ -1,0 +1,5 @@
+<Bindings>
+	<Binding name="POCKETLORE_READ" header="POCKETLORE" category="ADDONS">
+		PocketLore_Read()
+	</Binding>
+</Bindings>

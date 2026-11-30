@@ -1,0 +1,115 @@
+local _, ns = ...
+local zones = ns.Zones("enUS")
+
+zones[11] = { places = {
+    [11] = "A marsh between Khaz Modan and Lordaeron. The dwarves lost the bridge and Dun Modr to the Dark Iron, and the Dragonmaw orcs are stirring in the mountains again.", -- Wetlands
+    [150] = "The dwarves' port and stronghold in the Wetlands. The Old Horde built the fleet that invaded Hillsbrad here, and today it bears the name of King Terenas Menethil.", -- Menethil Harbor
+    [2103] = "In the keep's war room, Captain Stoutfist organizes the defense against the Dragonmaw.", -- Menethil Keep
+    [2104] = "The harbor tavern. Sailors, smugglers and spies all pass through here.", -- Deepwater Tavern
+    [836] = "The pass between Loch Modan and the Wetlands. The Dragonmaw settled in it to cut off the land route to Menethil Harbor.", -- Dun Algaz
+    [205] = "The dwarven town fell to the Dark Iron right after the attack on the Thandol Span. Most of the regiment died.", -- Dun Modr
+    [881] = "The great dwarven bridge to Arathi. The Dark Iron blew up the west span, and many soldiers died defending the crossing.", -- Thandol Span
+    [118] = "The dwarves were digging up rare artifacts when they found huge bones. Raptors overran the site right after and killed many.", -- Whelgar's Excavation Site
+    [1037] = "The fortress the Wildhammer built after the War of the Three Hammers. The Dragonmaw took it and kept the red dragons captive there.", -- Grim Batol
+    [1036] = "The camp where the Dragonmaw regroup. From here Chieftain Nek'rosh plans the siege of Menethil.", -- Angerfang Encampment
+    [1038] = "The gates of the old fortress, now guarded by the Dragonmaw. One of the great ancient golems stands near here.", -- Dragonmaw Gates
+    [1039] = "The sunken ships of the Third Fleet of Kul Tiras, burned by red dragons ridden by orcs. Some say the crews still walk them.", -- The Lost Fleet
+    [309] = "The tomb of an important dwarf, which an old man visits every week. It's been full of oozes lately.", -- Ironbeard's Tomb
+    [1020] = "Bog of the Mosshide gnolls. Their numbers grew, they trample the marsh and cut too much wood for their fires.", -- Mosshide Fen
+    [1016] = "The Dark Iron have camps on this hill, full of powder stolen from the dwarves.", -- Direforge Hill
+    [1017] = "Territory of the Razormaw raptors. They've grown afraid of their own leader, who went mad.", -- Raptor Ridge
+    [1022] = "The murlocs came up from the deep and built villages on the coast. They harass fishers and merchants.", -- Bluegill Marsh
+} }
+
+zones[16732] = { places = {
+    [16732] = "Land no dwarf had set foot on, in the mountains of the Wetlands. An excavation crew from Loch Modan went in after ancient ruins, and not all of them came back.", -- Excavation Site: Wetlands
+    [16878] = "A thicket of towering grasses, unlike anything else. Some say it's a lost primordial grass.", -- Stalker's Thicket
+    [16879] = "A great titan construct stands here, tied to the inscriptions on the Goaz Stone.", -- Site of the Guardian
+} }
+
+local q = {}
+zones[11].quests = q
+
+q[304] = "Many soldiers died at Dun Modr, among them the brother of the dwarf asking for help. The Wetlands' Dark Iron are led by a cowardly warlock, Balgaras the Foul." -- A Grim Task
+q[98459] = "Bart Tidewater calls himself captain of the Maiden's Virtue, but the ship is nothing but a rock in Tanaris. He's an actor who won the boat at poker." -- A Lack of Virtue
+q[98282] = "Some recipes call for ingredients from very dangerous places. In this marsh it seems everything is venomous, and the alchemist needs more antivenom before moving on." -- Alchemical Hazards
+q[471] = "The tanner's apprentice went to skin the giant crocolisks and didn't come back. They found him in bad shape. The midwife thinks he'll pull through, but the skins are still missing." -- Apprentice's Duties
+q[275] = "Something festers in the Wetlands. The Fen Creepers have risen, like fevered blisters on the land, and they have to go back into the marsh for the fever to break." -- Blisters on the Land
+q[98208] = "The Flying Osprey sank here along with the Third Fleet. Its cargo held Nord'el, the Bloom of the Heavens, sacred to the elves, and an elf came from Teldrassil to recover it." -- Bloom of the Heavens
+q[98209] = "The elf is still worn out from the journey and from fleeing the murlocs. She asks that the flower go to Elder Thundris Windweaver, in Auberdine." -- Bloom of the Heavens
+q[88756] = "The Dark Iron stole barrels of explosives from the dwarves' construction site and took them to their camps on Direforge Hill. Nobody wants to see what they do with powder." -- Bring Back a Bang
+q[98283] = "The Razormaw raptors used to keep the land from overgrowing. Now they live in fear of their leader, named only for the carnage it leaves, who seems to have gone mad from the land's sickness." -- Carnage
+q[279] = "Murlocs are crawling up from the deep and building villages on the coast. One of them, Gobbler, harasses merchants on the road and runs back to the huts." -- Claws from the Deep
+q[293] = "The curse on the Eye of Paleth won't lift. The Eyes were made by human priests, and the one who can help is Archbishop Benedictus, at the cathedral in Stormwind." -- Cleansing the Eye
+q[98240] = "The order for whelp scales is in: one Howin Kindfeather sent his gryphon into town with a letter." -- Crimson Crate Delivery
+q[98072] = "Crocolisks are steady money, but whelp scales are worth far more. He calls the whelps 'crocs of the sky'." -- Crocs of the Sky
+q[469] = "If you're headed to Menethil, you can take along a bundle of crocolisk skins. It's a good place to buy goods and have a pint." -- Daily Delivery
+q[98291] = "Howin wants to go back into Grim Batol and take it back for the Wildhammer, or at least learn a thing or two. Before that, the Dragonmaw marching through the mountains have to fall." -- Death to the Dragonmaw
+q[474] = "The catapults are burned. Chieftain Nek'rosh is next." -- Defeat Nek'rosh
+q[470] = "On his weekly visit to Ironbeard's Tomb, the old man was attacked by oozes and threw his bag at one. The ooze swallowed it." -- Digging Through the Ooze
+q[472] = "Dun Modr fell to the Dark Iron. The regiment was attacked before it could regroup after the ambush at the bridge, and nearly all of them died." -- Fall of Dun Modr
+q[1132] = "Fiora Longears makes her living telling people about Kalimdor, the land of opportunity across the sea." -- Fiora Longears
+q[277] = "The Mosshides cut the Wetlands' trees to make fire and keep warm. The druid can't stand it anymore and wants to take their flints." -- Fire Taboo
+q[98293] = "The Dragonmaw are stockpiling all kinds of weapons. Better to take them before more soldiers get armed." -- Forced Disarmament
+q[98221] = "In the Second War the Dragonmaw built a fleet here to take Hillsbrad and nearly did. The red dragons routed them, but their camp has started stirring again." -- From the Ashes
+q[98310] = "Bigger golems around the Wetlands carry inscriptions with the names missing from the Goaz Stone: Ados, Modr, Golm and Neru." -- Gleaning Our Future
+q[305] = "Tarrel's wife, Merrin, wrote every week from the Whelgar excavation. It's been two weeks without a letter." -- In Search of the Excavation Team
+q[306] = "The dig found huge bones, and right after, the raptors overran it. Many died, and the survivors are trapped on top of the bluff." -- In Search of the Excavation Team
+q[1302] = "James went with Lady Proudmoore across the sea and opened an inn over there. His brother hasn't heard from him in a while." -- James Hyal
+q[290] = "To break the crew's curse, the thing kept in the ship's strongbox has to be recovered. Captain Halyndor still walks his ship, the Intrepid." -- Lifting the Curse
+q[647] = "The dwarf drank so much moonshine he passed out on watch, and he promised to pay back a brewer in Southshore. He's already late." -- MacKreel's Moonshine
+q[465] = "The Dragonmaw are closer to attacking than anyone thought. Nek'rosh built catapults to besiege Menethil, and with Dun Algaz at war no reinforcements can get through." -- Nek'rosh's Gambit
+q[98223] = "The book was burned, maybe by the dragonfire that destroyed the clan. What little can be read describes the rituals with the Demon Soul the Dragonmaw used to control the dragons." -- Old Habits
+q[294] = "The bones drew the raptors, which killed Ormer's companions and trapped him, Merrin and the prospector on top of the bluff." -- Ormer's Revenge
+q[295] = "Time to make the raptors regret their bloodlust. The biggest of them are down below." -- Ormer's Revenge
+q[296] = "One of the raptors was bigger and meaner than the rest: Sarltooth. Ormer bets it's the one who brought the pack." -- Ormer's Revenge
+q[634] = "The dwarves are waiting for reinforcements from Ironforge. Meanwhile, the Alliance has a camp at Refuge Pointe, in the Arathi Highlands, that might spare some soldiers." -- Plea to the Alliance
+q[98245] = "Howin hates the Dark Iron, the Dragonmaw and the drakes they rode. Whelp scales protect against fire, but weaving them together is a pain." -- Razormaw Needling
+q[281] = "Murlocs raided the merchant ship Blind Princess and dragged part of the cargo overboard, including a valuable statuette of King Terenas Menethil." -- Reclaiming Goods
+q[473] = "The Dragonmaw are showing their strength in more places than Dun Algaz. Captain Stoutfist wants to talk to anyone willing to help." -- Report to Captain Stoutfist
+q[468] = "Mountaineer Rockgar is looking for volunteers to go through Dun Algaz into the Wetlands." -- Report to Mountaineer Rockgar
+q[286] = "In the barrel, packed in straw, is a silver figure of a young long-haired paladin with his hammer raised. It's the Menethil statuette." -- Return the Statuette
+q[98189] = "The statuette was going to be delivered to Menethil Harbor when the ship was attacked. So close. The one who signs for it is Captain Stoutfist." -- Return the Statuette
+q[285] = "These huts have nothing. But the next clue will pay off: one of the huts to the north must have the statuette." -- Search More Hovels
+q[87491] = "The Dark Iron trapped a fire elemental next to their fire pit. If it gets loose, it promises to burn everything: the powder, the fortress, the fuses." -- Spark of Freedom
+q[98197] = "The Old Horde built this harbor to invade Hillsbrad by sea, with resources stolen from Khaz Modan. Much of it is still in the harbor since Admiral Proudmoore drove them off." -- Spoils of War
+q[98297] = "The gryphon's armor works. The bad news is a group of Dragonmaw is enslaving a red dragonspawn, and Howin won't let it happen again." -- Stopping the Cycle
+q[943] = "The original fossil is with Prospector Whelgar. The Stone of Relu was supposed to unlock its mystery, but one of the raptors swallowed it on the way." -- The Absent Minded Prospector
+q[455] = "The Dragonmaw spread into Dun Algaz. If they stay, Loch Modan loses the land route to Menethil Harbor, the dwarves' port." -- The Algaz Gauntlet
+q[289] = "Fitzsimmons is the only survivor of the Third Fleet of Kul Tiras. But he's not the only one still walking: one of the ships held a hidden and terrible treasure." -- The Cursed Crew
+q[303] = "While dwarven soldiers die far away for the Alliance, their own land falls to the Dark Iron. The bridge was destroyed and Dun Modr fell soon after." -- The Dark Iron War
+q[292] = "In the chest is a blackened orb pulsing with an eerie light. It's the treasure Fitzsimmons spoke of: a cursed Eye of Paleth." -- The Eye of Paleth
+q[463] = "The Greenwarden is a beast of the marsh, east of the fork to Dun Modr, among the crocolisks. Anyone looking for it must be crazy." -- The Greenwarden
+q[284] = "No sign of the statuette in these huts. Maybe in the two to the north and northeast." -- The Search Continues
+q[631] = "A huge explosion shook the hills, and good soldiers died defending the Thandol Span. Old Rustlocke was sent to scout the east." -- The Thandol Span
+q[632] = "Old Rustlocke ran into a Dark Iron ambush. In his clenched fist there's a parchment." -- The Thandol Span
+q[633] = "The parchment shows Kam Deepfury, the mind behind the attack, stashed explosives across the bridge, in Arathi." -- The Thandol Span
+q[288] = "The Third Fleet of Kul Tiras was attacked by red dragons ridden by orcs and sank off this coast. The first mate of the Wave Mistress is the only survivor." -- The Third Fleet
+q[98230] = "After the War of the Three Hammers, the Wildhammer founded Grim Batol, with gryphons flying everywhere. It didn't last long." -- This Land Was Their Land
+q[276] = "The Mosshide gnolls lived in peace in the Wetlands for many years. Now they're too many, trample the marsh and cut too much wood. They're out of balance with the land." -- Tramping Paws
+q[98246] = "Howin's gryphon needs a full belly before the flight, and Razormaw raptor eggs have yolks the size of a gnome's head." -- Trying Times
+q[299] = "Before the invasion the prospector dug up a tablet, the Goaz Stone. The text speaks of a 'divine plan' and a 'doomed prophecy', and breaks off in four places." -- Uncovering the Past
+q[98216] = "Old Gods? That can't be good. A new part of the stone speaks of some kind of guardian, tied to it." -- Understanding Our Present
+q[98461] = "Hollee studied with Tarrel, who was great at all things excavation, and they went separate ways after graduating. She wants to know he's alright and to send him a note. He's in the Wetlands, with his wife." -- Unrequited Love
+q[464] = "The Dragonmaw were nearly wiped out by the end of the Second War, when they lost control of their dragons. The few left fled into the mountains, and now they're gaining strength." -- War Banners
+q[484] = "James Halloran's cured skins are sold all over the world. He's short on the softest ones, from young crocolisks." -- Young Crocolisk Skins
+q[97171] = "The horses here come from Lordaeron stock crossed with local ones. They're trained not to spook, even in danger." -- Your First Horse
+q[98166] = "The horses here come from Lordaeron stock crossed with local ones. They're trained not to spook, even in danger." -- Your First Horse
+
+local x = {}
+zones[16732].quests = x
+
+x[95697] = "An Orgrimmar tavern wants to serve raptor to draw in customers. But the cook wants something worthy of the capital, not the taste of the old village." -- Changing Tastes
+x[95663] = "The Dragonmaw are known for magic strong enough to make dragons serve, and word is they're preparing a display of it in the Wetlands." -- Dragonmaw Rumors
+x[98823] = "The object looks like much more than a carving. The ones who know about buried ruins and forgotten lands are the Earthen Ring." -- Earthen Echo
+x[95664] = "The shard scatters light like a living prism. Nobody knows what it is, but the power feels ancient. The ones who'd know are on the Elder Rise, in Thunder Bluff." -- Elder Knowledge
+x[95795] = "The dwarf lies dead in the fen. His brother in Lakeshire deserves to hear from someone what happened." -- Fallen in the Fen
+x[95809] = "The alchemist's husband braids a heart out of reeds to send to her. With the path clear, he'll gather his herbs and head home." -- Heartwoven
+x[98815] = "The highlands hold ruins an expedition is exploring, with beasts of their own inside. The hunter wants their hides." -- Highland Hides
+x[95646] = "A corruption is seeping through the mountain gully. Freshwater creatures, without the sea's salt, have little strength against it." -- Horrors in the Highland
+x[95810] = "The piece of the rock automaton has a texture unlike anything you've touched. It's more device than debris, and Prospector Whelgar will want to see it." -- Lost Relic Carry
+x[95647] = "Ardin climbs any peak after herbs for his wife's alchemy. An excavation crew came by talking about giant grasses, and he went to look." -- Lost in the Thicket Things
+x[95682] = "What's left of the dragon-taming clan thinks it found a way back to power. The Deathstalkers want to move in unseen." -- Open the Maw
+x[98824] = "With titan-like inscriptions like those, this prism belongs in the Hall of Explorers in Ironforge." -- Prehistoric Prism
+x[95737] = "A Wetlands alchemist wrote about a primordial grass her husband's crew was digging up. Then the letters stopped." -- Seeking Caitlin
+x[95772] = "The dwarf's brother went with a crew from Loch Modan to dig in hills no dwarf had ever set foot in. He always writes after he leaves, and this time he didn't." -- Songblade Search

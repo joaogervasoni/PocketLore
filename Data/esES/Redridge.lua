@@ -1,0 +1,63 @@
+local _, ns = ...
+local zones = ns.Zones("esES")
+
+zones[44] = { places = {
+    [44] = "Villa del Lago vive bajo asedio. Los orcos Roca Negra bajaron de Las Estepas Ardientes, al norte, los gnolls tomaron las colinas, y Ventormenta no manda los refuerzos que pide el pueblo.", -- Redridge Mountains
+    [69] = "El pueblo está sitiado y el puente, que destruyeron los orcos, todavía se está reconstruyendo. El magistrado Salomón ya le ha pedido ayuda a todo el que ha podido.", -- Lakeshire
+    [68] = "El lago es famoso por su pez luna moteado, un pescado que siempre tiene comprador. Los múrlocs pescan tanto que en los muelles temen quedarse sin nada.", -- Lake Everstill
+    [2099] = "Los orcos Roca Negra tomaron el fuerte, y es desde aquí que salen los ataques contra Villa del Lago.", -- Stonewatch Keep
+    [70] = 2099, -- Stonewatch
+    [96] = "Aquí vive Morganth, un mago que usa lo arcano para sembrar el miedo en Villa del Lago.", -- Tower of Ilgalar
+    [1000] = "El valle del este de las montañas es territorio de los gnolls Pielsombra, que obedecen a un mago.", -- Galardell Valley
+    [97] = "El molino mandaba la madera para reconstruir el puente de Villa del Lago. Se paró porque lo invadieron las tarántulas.", -- Alther's Mill
+    [996] = "Un campamento Roca Negra al norte de Villa del Lago, junto al camino a Las Estepas Ardientes. Aquí se quedan los campeones que dirigen cada unidad del clan.", -- Render's Camp
+    [997] = "Un grupo de orcos en el sureste de Crestagrana, lejos del resto del clan. Dicen que trabajan con los Roca Negra del Fuerte de Petravista.", -- Render's Valley
+    [1001] = "El camino del sur lleva al Bosque del Ocaso y a Elwynn. Los guardias todavía lo patrullan, pero los gnolls ya acampan por el camino.", -- Lakeridge Highway
+    [1002] = "El cruce a la entrada de Crestagrana. La Autoridad Comercial de Azeroth puso aquí un puesto de comercio.", -- Three Corners
+} }
+
+local q = {}
+zones[44].quests = q
+
+q[124] = "Por si no bastara con los orcos, Verner Bonmete tiene gnolls rondando la loma detrás de su establo y llevándose los caballos que se alejan." -- A Baying of Gnolls
+q[129] = "Darcy preparó la comida para el guardia Parker, pero él está patrullando el camino al Bosque del Ocaso y ella no se arriesga a salir del pueblo. Quien se la lleve también se gana una comida." -- A Free Lunch
+q[94] = "El mago Theocritus tiene un rival, Morganth, que vive en la Torre de Ilgalar. Se le ocurrió una forma de espiarlo desde lejos y necesita que alguien lleve el glifo hasta allí." -- A Watchful Eye
+q[98386] = "Orcos, gnolls, múrlocs: todo retrasa el puente del supervisor Olento. Ahora el molino que manda la madera lo tomaron las tarántulas." -- Alther's Mill
+q[34] = "Un jabalí al que el alguacil Marris apodó Panzallena volvió a pisotear el jardín de Martie. Los narcisos tendrán que esperar a la próxima temporada." -- An Unwelcome Guest
+q[246] = "A Villa del Lago no le sobran hombres, pero alguien tiene que ir a ver a los gnolls acampados en el camino del sur y contar cuántos son." -- Assessing the Threat
+q[98387] = "No se puede hacer la guerra sin armas. Los Roca Negra avanzaron, pero los campamentos bajo el Fuerte de Petravista guardan sus armas y provisiones." -- Blackrock Blockade
+q[128] = "Los Roca Negra invadieron las tierras del rey de Ventormenta. Los jefes de cada unidad del clan se llaman campeones, y el magistrado los quiere a todos muertos." -- Blackrock Bounty
+q[20] = "Los orcos Roca Negra vinieron de Las Estepas Ardientes y tomaron el Fuerte de Petravista. Desde allí atacan el norte de Villa del Lago y tienen a la gente del pueblo encerrada como ganado." -- Blackrock Menace
+q[131] = "Martie recogió narcisos, su flor favorita. El ramo es del guardia Parker para Darcy." -- Delivering Daffodils
+q[116] = "La invasión orca retrasó el envío de bebida y la taberna de Villa del Lago está casi seca. El tabernero quiere una de cada rincón: Ventormenta, Villa Oscura, Villadorada y los Páramos de Poniente." -- Dry Times
+q[244] = "Un guardia que patrulla el camino vio campamentos gnoll al norte y al este. Villa del Lago tiene que saber que se están reuniendo." -- Encroaching Gnolls
+q[3741] = "Hilary perdió su collar mientras pescaba con su amigo, y debe de haberse caído al lago. Sus padres no los dejan nadar ahí porque bajo el agua hay cosas malas." -- Hilary's Necklace
+q[126] = "Los gnolls siguen cazando en las colinas sobre Villa del Lago, y un aullido suena más fuerte que los demás: el de Ululante, su jefe. Sin él la manada se dispersa." -- Howling in the Hills
+q[248] = "Theocritus notó que Morganth está enfrentado con los orcos del Fuerte de Petravista y quiere saber por qué. Para eso necesita otro glifo, escondido en una torre junto al fuerte." -- Looking Further
+q[145] = "El magistrado Salomón le escribió al alcalde de Villa Oscura para pedirle que la Guardia Nocturna, su guardia entrenada, ayude a defender Villa del Lago." -- Messenger to Darkshire
+q[146] = "Lord Cerranegro cree que Salomón se ha vuelto loco. La Guardia Nocturna solo existe porque Ventormenta abandonó Villa Oscura, y sin ella el pueblo caería antes de que los guardias salieran del bosque." -- Messenger to Darkshire
+q[120] = "Villa del Lago está bajo asedio constante y caerá sin refuerzos. El magistrado Salomón manda un informe urgente al general Marcus Jonathan, en Ventormenta." -- Messenger to Stormwind
+q[121] = "El general sigue esperando la respuesta del rey. Por ahora solo hay una carta que llevarle al magistrado." -- Messenger to Stormwind
+q[143] = "El ejército de Ventormenta ya debería haber llegado y nadie sabe por qué no lo ha hecho. Salomón oyó hablar de la milicia de los Páramos de Poniente y va a pedirle ayuda a Gryan Mantorrecio." -- Messenger to Westfall
+q[144] = "Gryan lee la petición con pesar: nadie que conociera la guerra de los Páramos de Poniente esperaría ayuda de la milicia. Solo existe porque Ventormenta también los abandonó a ellos." -- Messenger to Westfall
+q[219] = "El cabo Keeshan es lo que queda de un regimiento masacrado por los orcos. Recibió un golpe en la cabeza, se despertó prisionero en una cueva y está demasiado herido para volver solo." -- Missing In Action
+q[249] = "Theocritus descubrió el plan: Morganth busca la Guadaña de Elune, y puede que ya la tenga. Si es así, todo el reino lo va a sentir. Ya no basta con vigilar." -- Morganth
+q[150] = "Grupos de múrlocs cada vez más grandes se instalaron en las orillas del Lago Sempiterno y pescan sin parar. A este ritmo van a vaciar el lago." -- Murloc Poachers
+q[92] = "La chef Breanna dio de comer a toda la brigada de Ventormenta en el último ataque orco y se quedó con la despensa vacía. Lleva los ingredientes y ella prepara el estofado." -- Redridge Goulash
+q[119] = "El herrero de Villadorada aceptó mandar las 50 herraduras. Hay una nota atada a la caja, y él insiste en que Verner la lea." -- Return to Verner
+q[127] = "El Lago Sempiterno es famoso por su pez luna moteado, y siempre hay comprador. Si no sabes pescar, puedes quitárselos a los múrlocs." -- Selling Fish
+q[115] = "Los Roca Negra trajeron nigromantes, y con ellos orbes de medianoche, objetos de poder demoníaco que ya les han costado caro a los defensores de Crestagrana." -- Shadow Magic
+q[98247] = "Una etiqueta rota en la caja dice que es de la Autoridad Comercial de Azeroth y que tiene que volver a su puesto de Tres Caminos, en Crestagrana. Al mensajero le pagan el viaje." -- Shipping Label
+q[98407] = "Los gnolls acampan cada vez más cerca de los humanos. Respetan la fuerza por encima de todo, así que la idea es derribar a los peores y llevarse sus collares como trofeo." -- Show of Force
+q[95816] = "Un formulario de la Autoridad Comercial de Azeroth que da a un artesano el derecho a poner carteles anunciando su oficio por todo Azeroth." -- Sign Me Up!
+q[91] = "Un mago llamado Morganth se instaló en el este de Crestagrana y controla al clan gnoll Pielsombra. Según las leyes de Villa del Lago, ayudar a un enemigo del reino se castiga con la muerte." -- Solomon's Law
+q[19] = "Avanzados y renegados Roca Negra preparan emboscadas en el camino entre Villa del Lago y el Fuerte de Petravista. A los avanzados los dirige un orco llamado Tharil'zun." -- Tharil'zun
+q[89] = "En la última invasión orca el pueblo fundió su hierro para hacer balas, espadas y armaduras. El nuevo cargamento lo robaron los gnolls, y el puente se quedó sin materiales." -- The Everstill Bridge
+q[125] = "Las herramientas de Olento venían de Villadorada en carro, pero el puente voló. Las pusieron en un barco, y los orcos le dieron al barco con una catapulta. La caja de herramientas está en el fondo del lago." -- The Lost Tools
+q[118] = "Verner gastó tanto hierro equipando a los guardias de Ventormenta que no le queda para herrar a los caballos del establo. Le pide herraduras al herrero de Villadorada." -- The Price of Shoes
+q[178] = "Del colgante sale una voz: es el mago Theocritus, desde Elwynn. Los gnolls Pielsombra usan estos colgantes para hablar con su amo, y él aprendió a usar el mismo canal." -- Theocritus' Retrieval
+q[122] = "Verner va a pagar las herraduras de Villadorada con escamas de cría de dragón negro. Suelen volar al sur de Villa del Lago." -- Underbelly Scales
+q[130] = "El guardia Parker quiere mandarle flores a Darcy, pero en secreto: la herborista no puede saber de quién son ni para quién." -- Visit the Herbalist
+q[169] = "Gath'Ilzogg dirigió la toma del Fuerte de Petravista y los ataques contra Villa del Lago. Está atrincherado en el fuerte planeando los siguientes, y el magistrado paga por su cabeza." -- WANTED: Gath'Ilzogg
+q[95999] = "El incinerador Gar'im dirige una banda de orcos en el Valle de Render y parece trabajar con los Roca Negra del Fuerte de Petravista. Él y sus nigromantes son peligrosos." -- WANTED: Incinerator Gar'im
+q[180] = "El teniente Fangore dirige a los gnolls Pielsombra por orden de Morganth. El magistrado lo quiere muerto, con su zarpa como prueba." -- WANTED: Lieutenant Fangore

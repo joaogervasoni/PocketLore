@@ -1,0 +1,115 @@
+local _, ns = ...
+local zones = ns.Zones("esES")
+
+zones[11] = { places = {
+    [11] = "Un pantano entre Khaz Modan y Lordaeron. Los enanos perdieron el puente y Dun Modr a manos de los Hierro Negro, y los orcos Faucedraco vuelven a agitarse en las montañas.", -- Wetlands
+    [150] = "El puerto y bastión de los enanos en Los Humedales. La antigua Horda construyó aquí la flota que invadió Trabalomas, y hoy lleva el nombre del rey Terenas Menethil.", -- Menethil Harbor
+    [2103] = "En la sala de guerra del castillo, el capitán Puñorrecio organiza la defensa contra los Faucedraco.", -- Menethil Keep
+    [2104] = "La taberna del puerto. Por aquí pasan marineros, contrabandistas y espías.", -- Deepwater Tavern
+    [836] = "El paso entre Loch Modan y Los Humedales. Los Faucedraco se instalaron en él para cortar el camino por tierra hacia el Puerto de Menethil.", -- Dun Algaz
+    [205] = "El pueblo enano cayó en manos de los Hierro Negro justo después del ataque al Puente Thandol. Murió casi todo el regimiento.", -- Dun Modr
+    [881] = "El gran puente enano hacia Arathi. Los Hierro Negro volaron el tramo oeste, y muchos soldados murieron defendiendo el paso.", -- Thandol Span
+    [118] = "Los enanos estaban desenterrando objetos raros cuando encontraron unos huesos enormes. Justo después, los raptores invadieron la excavación y mataron a muchos.", -- Whelgar's Excavation Site
+    [1037] = "La fortaleza que construyeron los Martillo Salvaje después de la guerra de los Tres Martillos. Los Faucedraco la tomaron y tuvieron allí cautivos a los dragones rojos.", -- Grim Batol
+    [1036] = "El campamento donde se reagrupan los Faucedraco. Desde aquí, el jefe Nek'rosh planea el asedio de Menethil.", -- Angerfang Encampment
+    [1038] = "Las puertas de la antigua fortaleza, ahora vigiladas por los Faucedraco. Cerca de aquí se alza uno de los grandes gólems antiguos.", -- Dragonmaw Gates
+    [1039] = "Los barcos hundidos de la Tercera Flota de Kul Tiras, quemados por dragones rojos montados por orcos. Hay quien dice que sus tripulaciones todavía andan por ellos.", -- The Lost Fleet
+    [309] = "La tumba de un enano importante, que un anciano visita todas las semanas. Últimamente está llena de mocos.", -- Ironbeard's Tomb
+    [1020] = "El pantano de los gnolls Pellejomusgo. Cada vez son más, pisotean el pantano y cortan demasiada leña para sus hogueras.", -- Mosshide Fen
+    [1016] = "Los Hierro Negro tienen campamentos en este cerro, llenos de pólvora robada a los enanos.", -- Direforge Hill
+    [1017] = "Territorio de los raptores Tajobuche. Ahora le tienen miedo a su propio líder, que enloqueció.", -- Raptor Ridge
+    [1022] = "Los múrlocs subieron de las profundidades y construyeron aldeas en la costa. Acosan a pescadores y mercaderes.", -- Bluegill Marsh
+} }
+
+zones[16732] = { places = {
+    [16732] = "Una tierra que ningún enano había pisado, en las montañas de Los Humedales. Un equipo de excavación de Loch Modan entró buscando ruinas antiguas, y no todos volvieron.", -- Excavation Site: Wetlands
+    [16878] = "Un matorral de hierbas altísimas, distinto a todo lo demás. Hay quien dice que es una hierba primigenia perdida.", -- Stalker's Thicket
+    [16879] = "Aquí se alza un gran ingenio de los titanes, ligado a las inscripciones de la piedra de Goaz.", -- Site of the Guardian
+} }
+
+local q = {}
+zones[11].quests = q
+
+q[304] = "Muchos soldados murieron en Dun Modr, entre ellos el hermano del enano que pide ayuda. A los Hierro Negro de Los Humedales los dirige un brujo cobarde, Balgaras el Hediondo." -- A Grim Task
+q[98459] = "Bart Mareaqua dice ser capitán del Maiden's Virtue, pero el barco no es más que una roca en Tanaris. Es un actor que ganó el barco al póquer." -- A Lack of Virtue
+q[98282] = "Algunas recetas piden ingredientes de lugares muy peligrosos. En este pantano parece que todo es venenoso, y hace falta más antídoto antes de seguir con la alquimia." -- Alchemical Hazards
+q[471] = "El aprendiz del curtidor fue a desollar a los crocoliscos gigantes y no volvió. Lo encontraron mal herido. La comadrona cree que saldrá adelante, pero las pieles siguen sin aparecer." -- Apprentice's Duties
+q[275] = "Algo se pudre en Los Humedales. Los trepadores del cubil brotaron como ampollas febriles sobre la tierra, y tienen que volver al pantano para que baje la fiebre." -- Blisters on the Land
+q[98208] = "El Pigargo volador se hundió aquí junto con la Tercera Flota. En su carga iba Nord'el, Bloom of the Heavens, una flor sagrada para los elfos, y una elfa vino desde Teldrassil a recuperarla." -- Bloom of the Heavens
+q[98209] = "La elfa sigue agotada por el viaje y por huir de los múrlocs. Pide que la flor llegue al anciano Thundris Tejevientos, en Auberdine." -- Bloom of the Heavens
+q[88756] = "Los Hierro Negro robaron barriles de explosivos de la obra de los enanos y se los llevaron a sus campamentos del Cerro Fraguaferoz. Nadie quiere ver qué hacen con la pólvora." -- Bring Back a Bang
+q[98283] = "Los raptores Tajobuche evitaban que la tierra se llenara de maleza. Ahora viven con miedo a su líder, al que solo conocen por la carnicería que deja, y que parece haber enloquecido por la enfermedad de la tierra." -- Carnage
+q[279] = "Los múrlocs suben de las profundidades y construyen aldeas en la costa. Uno de ellos, Engullidor, acosa a los mercaderes en el camino y vuelve corriendo a las chozas." -- Claws from the Deep
+q[293] = "La maldición del Ojo de Paleth no se va. Los Ojos los hicieron sacerdotes humanos, y quien puede ayudar es el arzobispo Benedictus, en la catedral de Ventormenta." -- Cleansing the Eye
+q[98240] = "Llegó el pedido de escamas de cría: un tal Howin Plumamable mandó a su grifo al pueblo con una carta." -- Crimson Crate Delivery
+q[98072] = "Los crocoliscos dan dinero seguro, pero las escamas de cría valen mucho más. A las crías las llama 'crocos del cielo'." -- Crocs of the Sky
+q[469] = "Si vas hacia Menethil, puedes llevarte un fardo de pieles de crocolisco. Es un buen sitio para comprar mercancías y tomarse una cerveza." -- Daily Delivery
+q[98291] = "Howin quiere volver a Grim Batol y recuperarla para los Martillo Salvaje, o al menos aprender algo. Antes de eso, tienen que caer los Faucedraco que marchan por las montañas." -- Death to the Dragonmaw
+q[474] = "Las catapultas están quemadas. El siguiente es el jefe Nek'rosh." -- Defeat Nek'rosh
+q[470] = "En su visita semanal a la Tumba de Barbaférrea, unos mocos atacaron al anciano, y él le tiró su bolsa a uno. El moco se la tragó." -- Digging Through the Ooze
+q[472] = "Dun Modr cayó en manos de los Hierro Negro. Atacaron al regimiento antes de que pudiera reagruparse tras la emboscada en el puente, y murieron casi todos." -- Fall of Dun Modr
+q[1132] = "Fiora Orejona se gana la vida hablándole a la gente de Kalimdor, la tierra de las oportunidades al otro lado del mar." -- Fiora Longears
+q[277] = "Los Pellejomusgo talan los árboles de Los Humedales para hacer fuego y calentarse. Al druida se le acabó la paciencia y quiere quitarles el sílex." -- Fire Taboo
+q[98293] = "Los Faucedraco están acumulando todo tipo de armas. Mejor quitárselas antes de que se armen más soldados." -- Forced Disarmament
+q[98221] = "En la Segunda Guerra, los Faucedraco construyeron aquí una flota para tomar Trabalomas y casi lo consiguen. Los dragones rojos los pusieron en fuga, pero su campamento ha empezado a agitarse otra vez." -- From the Ashes
+q[98310] = "Por Los Humedales hay gólems más grandes con inscripciones de los nombres que faltan en la piedra de Goaz: Ados, Modr, Golm y Neru." -- Gleaning Our Future
+q[305] = "La mujer de Tarrel, Merrin, escribía todas las semanas desde la excavación de Whelgar. Ya van dos semanas sin carta." -- In Search of the Excavation Team
+q[306] = "En la excavación encontraron huesos enormes y, justo después, los raptores la invadieron. Murieron muchos, y los supervivientes están atrapados en lo alto del risco." -- In Search of the Excavation Team
+q[1302] = "James se fue con Lady Valiente al otro lado del mar y abrió una posada allí. Hace tiempo que su hermano no sabe nada de él." -- James Hyal
+q[290] = "Para romper la maldición de la tripulación, hay que recuperar lo que se guarda en la caja fuerte del barco. El capitán Halyndor todavía recorre su barco, El Intrépido." -- Lifting the Curse
+q[647] = "El enano bebió tanto licor de luna que se desmayó en plena guardia, y prometió pagarle a un cervecero de Costasur. Ya va con retraso." -- MacKreel's Moonshine
+q[465] = "Los Faucedraco están más cerca de atacar de lo que se pensaba. Nek'rosh construyó catapultas para asediar Menethil, y con Dun Algaz en guerra no pueden pasar refuerzos." -- Nek'rosh's Gambit
+q[98223] = "El libro está quemado, quizá por el fuego de dragón que destruyó al clan. Lo poco que se lee describe los rituales con el Alma de Demonio que usaban los Faucedraco para controlar a los dragones." -- Old Habits
+q[294] = "Los huesos atrajeron a los raptores, que mataron a los compañeros de Ormer y lo dejaron atrapado a él, a Merrin y al prospector en lo alto del risco." -- Ormer's Revenge
+q[295] = "Es hora de que los raptores se arrepientan de su sed de sangre. Los más grandes están ahí abajo." -- Ormer's Revenge
+q[296] = "Uno de los raptores era más grande y más malo que el resto: Sarldente. Ormer apuesta a que fue el que trajo a la manada." -- Ormer's Revenge
+q[634] = "Los enanos esperan refuerzos de Forjaz. Mientras tanto, la Alianza tiene un campamento en el Refugio de la Zaga, en las Tierras Altas de Arathi, que quizá pueda prestar algunos soldados." -- Plea to the Alliance
+q[98245] = "Howin odia a los Hierro Negro, a los Faucedraco y a los dracos que montaban. Las escamas de cría protegen del fuego, pero tejerlas es un fastidio." -- Razormaw Needling
+q[281] = "Los múrlocs asaltaron el barco mercante La princesa ciega y tiraron por la borda parte de la carga, entre ella una valiosa estatuilla del rey Terenas Menethil." -- Reclaiming Goods
+q[473] = "Los Faucedraco están mostrando su fuerza en más sitios que Dun Algaz. El capitán Puñorrecio quiere hablar con quien esté dispuesto a ayudar." -- Report to Captain Stoutfist
+q[468] = "El montaraz Rockgar busca voluntarios para cruzar Dun Algaz hasta Los Humedales." -- Report to Mountaineer Rockgar
+q[286] = "En el barril, envuelta en paja, hay una figura de plata de un joven paladín de pelo largo con el martillo en alto. Es la estatuilla de Menethil." -- Return the Statuette
+q[98189] = "La estatuilla iba a entregarse en el Puerto de Menethil cuando atacaron el barco. Tan cerca. Quien firma la entrega es el capitán Puñorrecio." -- Return the Statuette
+q[285] = "En estas chozas no hay nada. Pero la próxima pista dará fruto: una de las chozas del norte debe de tener la estatuilla." -- Search More Hovels
+q[87491] = "Los Hierro Negro atraparon a un elemental de fuego junto a su hoguera. Si se suelta, promete quemarlo todo: la pólvora, la fortaleza, las mechas." -- Spark of Freedom
+q[98197] = "La antigua Horda construyó este puerto para invadir Trabalomas por mar, con recursos robados de Khaz Modan. Mucho de eso sigue en el puerto desde que el almirante Valiente los echó." -- Spoils of War
+q[98297] = "La armadura del grifo funciona. La mala noticia es que un grupo de Faucedraco está esclavizando a un dragauro rojo, y Howin no va a dejar que vuelva a pasar." -- Stopping the Cycle
+q[943] = "El fósil original lo tiene el prospector Whelgar. La Piedra de Relu tenía que desvelar su misterio, pero uno de los raptores se la tragó por el camino." -- The Absent Minded Prospector
+q[455] = "Los Faucedraco se extendieron por Dun Algaz. Si se quedan, Loch Modan pierde el camino por tierra hacia el Puerto de Menethil, el puerto de los enanos." -- The Algaz Gauntlet
+q[289] = "Fistimos es el único superviviente de la Tercera Flota de Kul Tiras. Pero no es el único que sigue rondando: uno de los barcos llevaba un tesoro oculto y terrible." -- The Cursed Crew
+q[303] = "Mientras los soldados enanos mueren lejos por la Alianza, su propia tierra cae en manos de los Hierro Negro. El puente fue destruido y Dun Modr cayó poco después." -- The Dark Iron War
+q[292] = "En el cofre hay un orbe ennegrecido que late con una luz inquietante. Es el tesoro del que habló Fistimos: un Ojo de Paleth maldito." -- The Eye of Paleth
+q[463] = "El Guardaverde es una bestia del pantano, al este del desvío a Dun Modr, entre los crocoliscos. Quien lo busque tiene que estar loco." -- The Greenwarden
+q[284] = "Ni rastro de la estatuilla en estas chozas. Quizá esté en las dos del norte y el noreste." -- The Search Continues
+q[631] = "Una enorme explosión sacudió las colinas, y buenos soldados murieron defendiendo el Puente Thandol. Al viejo Herrumbra lo mandaron a explorar el este." -- The Thandol Span
+q[632] = "El viejo Herrumbra cayó en una emboscada de los Hierro Negro. En el puño apretado tiene un pergamino." -- The Thandol Span
+q[633] = "El pergamino muestra que Kam Furiahonda, el cerebro del ataque, escondió explosivos al otro lado del puente, en Arathi." -- The Thandol Span
+q[288] = "La Tercera Flota de Kul Tiras fue atacada por dragones rojos montados por orcos y se hundió frente a esta costa. El primer oficial del Dueña de las olas es el único superviviente." -- The Third Fleet
+q[98230] = "Después de la guerra de los Tres Martillos, los Martillo Salvaje fundaron Grim Batol, con grifos volando por todas partes. No duró mucho." -- This Land Was Their Land
+q[276] = "Los gnolls Pellejomusgo vivieron en paz en Los Humedales durante muchos años. Ahora son demasiados, pisotean el pantano y cortan demasiada leña. Rompieron el equilibrio con la tierra." -- Tramping Paws
+q[98246] = "El grifo de Howin necesita la barriga llena antes del vuelo, y los huevos de raptor Tajobuche tienen yemas del tamaño de la cabeza de un gnomo." -- Trying Times
+q[299] = "Antes de la invasión, el prospector desenterró una tablilla, la piedra de Goaz. El texto habla de un 'plan divino' y de una 'profecía condenada', y se corta en cuatro sitios." -- Uncovering the Past
+q[98216] = "¿Dioses antiguos? Eso no puede ser bueno. Una nueva parte de la piedra habla de una especie de guardián ligado a ella." -- Understanding Our Present
+q[98461] = "Hollee estudió con Tarrel, que era un genio en todo lo relacionado con las excavaciones, y tomaron caminos distintos al graduarse. Quiere saber si él está bien y mandarle una nota. Está en Los Humedales, con su mujer." -- Unrequited Love
+q[464] = "Los Faucedraco quedaron casi aniquilados al final de la Segunda Guerra, cuando perdieron el control de sus dragones. Los pocos que quedaron huyeron a las montañas, y ahora están recuperando fuerzas." -- War Banners
+q[484] = "Las pieles curtidas de James Halloran se venden por todo el mundo. Le faltan las más suaves, las de crocolisco joven." -- Young Crocolisk Skins
+q[97171] = "Los caballos de aquí vienen de razas de Lordaeron cruzadas con las de la zona. Están entrenados para no asustarse, ni siquiera ante el peligro." -- Your First Horse
+q[98166] = "Los caballos de aquí vienen de razas de Lordaeron cruzadas con las de la zona. Están entrenados para no asustarse, ni siquiera ante el peligro." -- Your First Horse
+
+local x = {}
+zones[16732].quests = x
+
+x[95697] = "Una taberna de Orgrimmar quiere servir raptor para atraer clientes. Pero en la cocina quieren algo digno de la capital, no el sabor de la vieja aldea." -- Changing Tastes
+x[95663] = "Los Faucedraco son conocidos por una magia tan fuerte que hace servir a los dragones, y se dice que preparan una demostración en Los Humedales." -- Dragonmaw Rumors
+x[98823] = "El objeto parece mucho más que una talla. Los que saben de ruinas enterradas y tierras olvidadas son los del Anillo de la Tierra." -- Earthen Echo
+x[95664] = "El fragmento dispersa la luz como un prisma vivo. Nadie sabe qué es, pero se nota un poder antiguo. Los que lo sabrían están en el Alto de los Ancestros, en Cima del Trueno." -- Elder Knowledge
+x[95795] = "El enano yace muerto en el pantano. Su hermano, en Villa del Lago, merece que alguien le cuente lo que pasó." -- Fallen in the Fen
+x[95809] = "El marido de la alquimista le trenza un corazón de juncos para mandárselo. Con el camino despejado, recogerá sus hierbas y volverá a casa." -- Heartwoven
+x[98815] = "En las tierras altas hay ruinas que una expedición está explorando, con sus propias bestias dentro. Alguien que vive de la caza quiere sus pieles." -- Highland Hides
+x[95646] = "Una corrupción se está filtrando por el barranco de la montaña. Las criaturas de agua dulce, sin la sal del mar, tienen poca fuerza contra ella." -- Horrors in the Highland
+x[95810] = "El trozo del autómata de roca tiene una textura distinta a todo lo que has tocado. Es más un aparato que un escombro, y el prospector Whelgar querrá verlo." -- Lost Relic Carry
+x[95647] = "Ardin sube a cualquier pico en busca de hierbas para la alquimia de su mujer. Pasó por aquí un equipo de excavación hablando de hierbas gigantes, y fue a echar un vistazo." -- Lost in the Thicket Things
+x[95682] = "Lo que queda del clan que domaba dragones cree haber encontrado la forma de volver al poder. Los Mortacechadores quieren entrar sin que los vean." -- Open the Maw
+x[98824] = "Con inscripciones como esas, parecidas a las de los titanes, este prisma tiene que estar en la Sala de los Expedicionarios de Forjaz." -- Prehistoric Prism
+x[95737] = "Una alquimista de Los Humedales escribía sobre una hierba primigenia que el equipo de su marido estaba desenterrando. Luego dejaron de llegar las cartas." -- Seeking Caitlin
+x[95772] = "El hermano del enano se fue con un equipo de Loch Modan a excavar en unas colinas que ningún enano había pisado. Siempre escribe después de salir, y esta vez no lo hizo." -- Songblade Search
